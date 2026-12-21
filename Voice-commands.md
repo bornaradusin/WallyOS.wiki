@@ -90,6 +90,23 @@ phrases below are examples, and similar sentences work too. Anything that isn't 
 | "Record a message for …" | Records a message for someone |
 | "Play message" | Plays a recorded message |
 
+## What WallyOS adds
+
+Most of what WallyOS adds isn't a voice command: it's things he does on his own. You'll see them while he roams,
+plays and sits on his charger:
+
+- **On the charger:** solar recharge, soaking up the light (daytime only).
+- **Exploring:** treasure hunt, tidy-up sweep, sniffing around, getting startled, daydreaming, patrolling, a curious peek.
+- **Moods:** happy wiggle, grumpy huff, feeling lonely, feeling proud, hiccups, a stretch and a yawn.
+- **With you:** peekaboo, getting shy, wanting attention, copying you, sweet lines and compliments said to your face.
+- **His own sounds** for all of the above, made from Vector's own sound style.
+
+Voice-wise, WallyOS adds:
+
+- **"Wally"** as the wake word.
+- **Interrupting him:** say "Wally" or press his button while he is answering, and he listens to you again straight away.
+- **"Play keepaway"** from Viccyware (listed above).
+
 ## Asking the AI
 
 Anything that isn't one of the commands above goes to the AI (with wire-pod's knowledge graph set up), so you can
