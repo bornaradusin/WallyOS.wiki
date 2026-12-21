@@ -50,19 +50,39 @@ WireOS voice keeps working.
 
 ## Install
 
-Ready-made downloads are coming to [Releases](https://github.com/bornaradusin/WallyOS/releases). Until then, build it yourself:
+Download-and-install, no building needed. SSH into the robot as root and run:
+
+```sh
+update-os latest
+```
+
+That only works on a robot already running WallyOS. From WireOS, give the full address of the newest release instead,
+for example:
+
+```sh
+update-os https://github.com/bornaradusin/WallyOS/releases/download/v3.0.2.101d/wallyos-3.0.2.101d.ota
+```
+
+It downloads and installs in a few minutes and restarts by itself. Your settings, wake word and robot identity are kept.
+After that, WallyOS keeps itself up to date from [Releases](https://github.com/bornaradusin/WallyOS/releases).
+To go back to WireOS, install WireOS's own update the same way.
+
+### Build it yourself
 
 ```sh
 git clone --recurse-submodules https://github.com/bornaradusin/WallyOS
 cd WallyOS
 ./build/build-v.sh
+WALLYOS_ROOT=.. sh wallyos/prepare_inputs.sh && sh wallyos/overlay_assets.sh
 ```
 
 The first build downloads the toolchain and dependencies and takes 20 to 30 minutes; later builds take a few minutes.
+`prepare_inputs.sh` fetches Viccyware's assets and the sound-bank tool next to the repository, and `overlay_assets.sh`
+merges the sounds and animations into the build.
 
-To put it on the robot, put its IP address in `robot_ip.txt` and its SSH key in `robot_sshkey` (both are ignored by
-Git, never commit them), run `./build/deploy-v.sh`, then reboot the robot. This replaces only the `/anki` folder;
-it doesn't touch the base OS, boot partitions or the robot's identity.
+To put a build on the robot, put its IP address in `robot_ip.txt` and its SSH key in `robot_sshkey` (both are ignored
+by Git, never commit them), run `./build/deploy-v.sh`, then reboot the robot. This replaces only the `/anki` folder; it
+doesn't touch the base OS, boot partitions or the robot's identity.
 
 ## Source
 
