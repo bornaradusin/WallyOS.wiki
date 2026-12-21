@@ -64,8 +64,13 @@ That only works on a robot already running WallyOS. From WireOS, give the full a
 for example:
 
 ```sh
-update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.0.0/wallyos-1.0.0.ota
+update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.1.1/wallyos-1.1.1.ota
 ```
+
+(Use the address of the `wallyos-….ota` file in the [newest release](https://github.com/bornaradusin/WallyOS/releases/latest).)
+
+Easier: with [my wire-pod build](https://github.com/bornaradusin/wire-pod), open **Bot Setup** and follow
+**Set up WallyOS**. It checks what the robot runs, installs the newest WallyOS and finishes the setup for you.
 
 It downloads and installs in a few minutes and restarts by itself. Your settings, wake word and robot identity are kept.
 After that, WallyOS keeps itself up to date from [Releases](https://github.com/bornaradusin/WallyOS/releases).

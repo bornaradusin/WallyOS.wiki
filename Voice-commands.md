@@ -101,7 +101,8 @@ phrases below are examples, and similar sentences work too. Anything that isn't 
 | "Be quiet" / "Stop" / "Shut up" | Stops what he is doing and quiets down |
 
 His voice has its own volume on top of the main volume. By default he talks a bit louder than his other sounds. Both
-volumes are saved on the robot and stay after a restart or an update.
+volumes are saved on the robot and stay after a restart or an update. With [my wire-pod build](https://github.com/bornaradusin/wire-pod)
+you can also set both on the robot's **Volume** settings page: **Sounds** and **Speaking**, each from Mute to High.
 
 ## Settings and messages
 
@@ -122,7 +123,7 @@ plays and sits on his charger:
 - **With you:** peekaboo, getting shy, wanting attention, copying you, sweet lines and compliments said to your face.
 - **New in 1.1.0, on his own:**
   - **Humming** while he drives around: a tune from his songbook (Can-Can, In the Hall of the Mountain King,
-    Beethoven's 5th, Danny Boy, Frère Jacques).
+    Beethoven's 5th, Danny Boy, FrÃ¨re Jacques).
   - **Sneezing:** "ah... ah... CHOO!" with a jolt.
   - **Chasing his tail:** spots his back light and spins after it, then gets dizzy.
   - **Sneaking:** slow tiptoe with shifty eyes.
@@ -146,7 +147,8 @@ Voice-wise, WallyOS adds:
 ## Asking the AI
 
 Anything that isn't one of the commands above goes to the AI (with wire-pod's knowledge graph set up), so you can
-just ask questions and chat. You don't need to say "I have a question" first, though it also works.
+just ask questions and chat. You don't need to say "I have a question" first, though it also works. While he waits
+for the answer his face shows the knowledge animation; his normal face comes back when he speaks.
 
 He keeps the conversation going: if he ends with a question, he listens for your reply without the wake word.
 While he talks, the AI also plays animations to show how he feels.
