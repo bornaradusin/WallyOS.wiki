@@ -64,7 +64,7 @@ That only works on a robot already running WallyOS. From WireOS, give the full a
 for example:
 
 ```sh
-update-os https://github.com/bornaradusin/WallyOS/releases/download/v3.0.2.101d/wallyos-3.0.2.101d.ota
+update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.0.0/wallyos-1.0.0.ota
 ```
 
 It downloads and installs in a few minutes and restarts by itself. Your settings, wake word and robot identity are kept.

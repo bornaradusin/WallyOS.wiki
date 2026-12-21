@@ -13,6 +13,7 @@ phrases below are examples, and similar sentences work too. Anything that isn't 
 | "Hello" | Greets you |
 | "Good morning" / "Good afternoon" | Morning greeting |
 | "Good night" | Says good night |
+| "Say goodnight to everyone" | Looks around at everyone, waves and says "Goodnight everyone!", then drives to his charger and goes to sleep |
 | "Goodbye" | Says goodbye |
 | "I love you" | Shows affection |
 | "Good robot" / "Awesome" | Happy reaction to praise |
@@ -63,6 +64,21 @@ phrases below are examples, and similar sentences work too. Anything that isn't 
 | "Play blackjack" | Starts a game of blackjack |
 | "Hit" / "Stand" | Your move during blackjack |
 
+## WallyOS games and tricks
+
+| Say | What he does |
+|---|---|
+| "Sing me a song" / "Sing something" | Sings a song from his songbook (a different one each time) |
+| "Roll a dice" | Shakes the dice in his arms, throws it, it tumbles across his face and he tells you the number |
+| "Flip a coin" / "Heads or tails" | Flicks a coin up, follows it with his eyes and shows heads or tails |
+| "Rock paper scissors" | Counts three pumps, then shows his pick (rock, paper or scissors) on his face |
+| "Give me a high five" | Lifts his arm all the way up; slap it and he celebrates |
+| "Count to ten" | Counts out loud with a little arm bounce on every number, then a ta-da |
+| "Magic 8-ball" (ask your question first, or just say it) | Shakes himself like the ball, then the answer floats up on his face |
+| "Staring contest" | Stares you down... and loses dramatically |
+| "Play dead" | Gasps, wobbles, flops over with X eyes, then pops back up |
+| "Beatbox" | Beatboxes with his own beeps, head bobbing to the beat |
+
 ## Time, timers and weather
 
 | Say | What he does |
@@ -77,10 +93,15 @@ phrases below are examples, and similar sentences work too. Anything that isn't 
 
 | Say | What he does |
 |---|---|
-| "Volume up" / "Louder" | Turns the volume up |
-| "Volume down" / "Quieter" | Turns the volume down |
+| "Volume up" / "Louder" | Turns the volume up (all his sounds and his voice) |
+| "Volume down" / "Quieter" | Turns the volume down (all his sounds and his voice) |
+| "Talk louder" / "Speak up" | Only his voice gets louder (10 steps); his other sounds stay the same |
+| "Talk quieter" / "Speak softer" | Only his voice gets quieter |
 | "Set the volume to â€¦" | Sets the volume level |
 | "Be quiet" / "Stop" / "Shut up" | Stops what he is doing and quiets down |
+
+His voice has its own volume on top of the main volume. By default he talks a bit louder than his other sounds. Both
+volumes are saved on the robot and stay after a restart or an update.
 
 ## Settings and messages
 
@@ -99,6 +120,18 @@ plays and sits on his charger:
 - **Exploring:** treasure hunt, tidy-up sweep, sniffing around, getting startled, daydreaming, patrolling, a curious peek.
 - **Moods:** happy wiggle, grumpy huff, feeling lonely, feeling proud, hiccups, a stretch and a yawn.
 - **With you:** peekaboo, getting shy, wanting attention, copying you, sweet lines and compliments said to your face.
+- **New in 1.1.0, on his own:**
+  - **Humming** while he drives around: a tune from his songbook (Can-Can, In the Hall of the Mountain King,
+    Beethoven's 5th, Danny Boy, Frère Jacques).
+  - **Sneezing:** "ah... ah... CHOO!" with a jolt.
+  - **Chasing his tail:** spots his back light and spins after it, then gets dizzy.
+  - **Sneaking:** slow tiptoe with shifty eyes.
+  - **Mirror moment:** catches his reflection, gasps and admires himself, with a wink.
+  - **Air guitar:** strums with his arm and head-bangs to a riff.
+  - **Hide and seek:** turns away, rolls off, covers his eyes and counts, then turns back and says "Found you!" when
+    he sees you.
+  - **Low battery grumble:** when his battery is getting low he gets droopy, grumbles and trudges along slowly.
+  - Each one waits a while before it can happen again (20 to 45 minutes), so they stay a surprise.
 - **His own sounds** for all of the above, made from Vector's own sound style.
 
 Voice-wise, WallyOS adds:
@@ -106,6 +139,9 @@ Voice-wise, WallyOS adds:
 - **"Wally"** as the wake word.
 - **Interrupting him:** say "Wally" or press his button while he is answering, and he listens to you again straight away.
 - **"Play keepaway"** from Viccyware (listed above).
+- **Games and tricks:** sing, dice, coin, rock paper scissors, high five, count to ten, magic 8-ball, staring contest,
+  play dead, beatbox and goodnight everyone (listed above).
+- **His own speaking volume:** "talk louder" / "talk quieter".
 
 ## Asking the AI
 
@@ -114,6 +150,16 @@ just ask questions and chat. You don't need to say "I have a question" first, th
 
 He keeps the conversation going: if he ends with a question, he listens for your reply without the wake word.
 While he talks, the AI also plays animations to show how he feels.
+
+## Questions to ask him
+
+These go to the AI and he answers in his own words:
+
+- "What's your favourite thing?"
+- "Who's your best friend?"
+- "What do you dream about?"
+- "What do you see?"
+- "What am I holding?"
 
 ## His camera
 
