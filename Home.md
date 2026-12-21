@@ -35,6 +35,10 @@ grumble, lonely hello, proud ta-da, sniff, startle squeak, dreamy hum, patrol be
 - **Solar charge boot screen** while he starts up.
 - **"Wally" wake word** built in, with higher sensitivity. A custom wake word you set yourself still takes priority.
 - **Better listening:** saying the wake word again, or pressing his button, while he's answering makes him listen again straight away.
+- **Smoother animations (60 fps), optional:** off by default, because it uses more power and makes him warmer. Turn it on or
+  off on the robot's **Animations** settings page in [my wire-pod build](https://github.com/bornaradusin/wire-pod) (1.0.7 or
+  later), or with the app intent `intent_wally_fps60` (`on` / `off`). It's saved on the robot and applies after he restarts.
+  Turn it off again if he runs warm.
 
 ### From Viccyware
 Cozmo-style face and eyes, extra reactions, games, singing, performances, behaviour tuning, no snoring at night,
@@ -95,8 +99,8 @@ doesn't touch the base OS, boot partitions or the robot's identity.
 
 ## Source
 
-Everything is on `main`. It starts at WireOS commit `ebf38c28`, the source of the official WireOS `3.0.2.36d`
-release, with WallyOS's commits on top. WireOS updates are taken from [WireOS](https://github.com/os-vector/wire-os-victor) directly.
+Everything is on `main`: WireOS up to commit `3cec4844` (November 2026, built with WireOS's newer toolchain) with
+WallyOS's commits on top. Releases are packed on the official WireOS `3.0.2.36d` base image. WireOS updates are taken from [WireOS](https://github.com/os-vector/wire-os-victor) directly.
 
 ## Credits
 
