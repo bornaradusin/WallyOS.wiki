@@ -48,6 +48,10 @@ WireOS voice keeps working.
   [My wire-pod build](https://github.com/bornaradusin/wire-pod) adds a local Whisper option and listens until you've
   finished talking.
 
+## Voice commands
+
+All voice commands are listed on the [Voice commands](Voice-commands) page.
+
 ## Install
 
 Download-and-install, no building needed. SSH into the robot as root and run:
