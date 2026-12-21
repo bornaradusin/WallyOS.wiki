@@ -95,6 +95,7 @@ release, with WallyOS's commits on top. WireOS updates are taken from [WireOS](h
 
 ## Credits
 
+- **[bornaradusin](https://github.com/bornaradusin)**: author of WallyOS (Wally's behaviours, sounds, animations, look, voice features and releases).
 - **Anki** and **Digital Dream Labs** created Vector and its original software.
 - **[WireOS](https://github.com/os-vector/wire-os-victor)** by Kerigan Creighton (kercre123) and contributors: the base of this project.
 - **[Viccyware](https://github.com/The-Viccyware-Group/Viccyware)** by the Viccyware Group (Switch-modder, lrdsnow,
