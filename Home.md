@@ -23,12 +23,15 @@ Twenty new animations, each with its own sound, mixed in with Vector's own behav
 | **Moods** | A happy wiggle when he's happy, grumbles when he's frustrated, gets lonely when nobody's been around, looks proud when he's confident |
 | **Idle** | Hiccups, stretches and yawns |
 | **On the charger** | Solar recharge (daytime only) |
+| **On his own** | Hums a tune while he drives, sneezes, chases his tail, sneaks around, admires himself in a mirror, plays air guitar, plays hide and seek ("Found you!"), and grumbles when his battery gets low |
+| **Voice games** | Sing, roll a dice, flip a coin, rock paper scissors, high five, count to ten, magic 8-ball, staring contest, play dead, beatbox, goodnight everyone (see [Voice commands](Voice-commands)) |
 
 Each behaviour has a cooldown, so they stay a nice surprise rather than a routine.
 
 ### Sounds
-Sixteen new sounds. Six are made new in Vector's style, and ten are remixed from Vector's own sounds (happy tune,
-grumble, lonely hello, proud ta-da, sniff, startle squeak, dreamy hum, patrol beep, shy giggle, pick-me chirps).
+His own sounds for everything above, made new in Vector's style or remixed from Vector's own sounds: a happy tune,
+grumble, lonely hello, proud ta-da, sniff, startle squeak, dreamy hum, patrol beep, shy giggle, pick-me chirps, sneeze,
+hums, gasp, beatbox, "found you" and more.
 
 ### Look and feel
 - **Amber-gold eyes** by default (you can still pick any colour in the app).
@@ -39,6 +42,13 @@ grumble, lonely hello, proud ta-da, sniff, startle squeak, dreamy hum, patrol be
   off on the robot's **Animations** settings page in [my wire-pod build](https://github.com/bornaradusin/wire-pod) (1.0.7 or
   later), or with the app intent `intent_wally_fps60` (`on` / `off`). It's saved on the robot and applies after he restarts.
   Turn it off again if he runs warm.
+
+### Under the hood
+- **Faster start-up:** most animations are stored in a compact format, so he is ready in about half the time.
+- **No recordings:** no wake word or voice audio is saved on the robot; old recordings are cleared when he starts.
+- **Calmer on the charger:** after listening for music and hearing none, he waits 10 minutes before listening again.
+- **Fixes:** shaking him in winter no longer crashes him, adding a face from wire-pod works, keepaway uses one correct copy.
+- **Newer WireOS base:** faster camera processing and WireOS's newer toolchain and libraries.
 
 ### From Viccyware
 Cozmo-style face and eyes, extra reactions, games, singing, performances, behaviour tuning, no snoring at night,
