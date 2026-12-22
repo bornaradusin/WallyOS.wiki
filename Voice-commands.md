@@ -116,9 +116,9 @@ intent (see [For developers](#for-developers)). They are saved on the robot.
 | Setting | Where | Choices |
 |---|---|---|
 | Speaking volume | **Volume** page, **Speaking** | Mute to High (also by voice, above) |
-| Screen brightness | **WallyOS extras**, Screen & eyes | Auto (dims in a dark room), Low, Medium (default), High (WallyOS 1.3.0) |
-| Eye size | **WallyOS extras**, Screen & eyes | Small, Medium, Normal (Vector's usual size), Large; applies to every animation (WallyOS 1.3.1) |
-| Smoother animations (60 fps) | **WallyOS extras**, Animations | On or off (off by default); applies after a restart (WallyOS 1.2.0) |
+| Screen brightness | **WallyOS extras** | Auto (dims in a dark room), Low, Medium (default), High (WallyOS 1.3.0) |
+| Eye size | **WallyOS extras** | Small, Medium, Normal (Vector's usual size), Large; applies to every animation (WallyOS 1.3.1) |
+| Smoother animations (60 fps) | **WallyOS extras** | On or off (off by default); applies after a restart (WallyOS 1.2.0) |
 | Longest question | **WallyOS extras** | 3 to 15 seconds (8 by default) (WallyOS 1.3.2) |
 | End-of-question pause | **WallyOS extras** | 0.2 to 1.5 seconds (0.6 by default), for every robot on that wire-pod (WallyOS 1.3.2) |
 | Speech glow | **WallyOS extras** | His back lights pulse while he talks; on or off (on by default) (WallyOS 1.3.2) |
