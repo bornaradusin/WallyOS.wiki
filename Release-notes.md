@@ -2,6 +2,105 @@
 
 Every release, newest first. This page updates itself when a release is published; downloads are on the [releases page](https://github.com/bornaradusin/WallyOS/releases).
 
+## [WallyOS 1.3.2](https://github.com/bornaradusin/WallyOS/releases/tag/v1.3.2)
+
+*2026-12-22*
+
+WallyOS 1.3.2 improves how well Wally hears you and how well he sees in low light.
+
+##### Install
+
+- **Any Vector**: open the [WallyOS setup page](https://bornaradusin.github.io/WallyOS/setup/) in Chrome or Edge on a computer or Android phone. It pairs the robot, unlocks it if needed, installs WallyOS and connects it to wire-pod.
+- **Already on WallyOS**: nothing to do. He updates himself from this page.
+- **From WireOS**: SSH into the robot as root and run:
+
+  ```sh
+  update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.3.2/wallyos-1.3.2.ota
+  ```
+
+  It downloads and installs in a few minutes and restarts by itself.
+
+For the SSH install you need an **unlocked (dev)** Vector that already runs **WireOS**. Either way you need a voice server such as [wire-pod](https://github.com/kercre123/wire-pod) (or [this build of it](https://github.com/bornaradusin/wire-pod)). Your settings, wake word and robot identity are kept. To go back to WireOS, install WireOS's own update the same way.
+
+##### Changed
+
+- **Commands said straight after "Hey Wally" are no longer cut off.** If you say the whole thing in one breath ("Hey Wally, what time is it"), the words you say while his listening sound plays are now sent too. If you pause after "Hey Wally" and wait for the sound, it works as before.
+- **Soft wake words are heard better.** To save power, the wake word detector only listens once the microphones pick up a sound, which could cut off the start of a quiet "Hey". It now also gets the moment just before that sound.
+- **Wake word sensitivity** is a little higher by default (0.85, was 0.80).
+- **Longer commands:** he now listens for up to 8 seconds after the wake word (was 6), and waits a bit longer for the answer from the server. The longest question is now a setting (3 to 15 seconds) on the wire-pod robot page.
+- **"Hey Wally" is heard better while he moves.** His microphones keep their noise reduction on while he drives, so you don't have to shout over his motors.
+
+##### Better in low light
+
+- His camera picture is a little brighter in the dark (camera gamma 2.0, was 1.7), and his camera may now turn its gain up further in a dim room (up to 6, was 3.8).
+- In a dark room he looks for faces in a contrast-boosted copy of the picture, so he finds you more easily. Recognising who you are still uses the normal picture. In normal light nothing changes.
+- He is less quick to decide that the lights went off.
+
+##### New
+
+- **"Hey Wally, come to my hand"** (app intent `intent_wally_come_to_hand`; in wire-pod "come to my hand", "come to my palm", "climb on my hand", "hop on my hand" and similar). He drives off the charger if needed, turns to where your voice came from with an excited "coming!", finds your face and drives over to you. He can't see hands, so he feels for yours with his front distance sensor, slows down and stops gently 3 to 6 cm in front of it. Then, picked at random so it isn't always the same:
+  - he nuzzles your hand, rubbing his face against it with a happy squint and a contented purr,
+  - he lowers his arm gently onto your fingers and does a happy little wiggle,
+  - he looks up at you, bounces his arms with big hopeful eyes and says what he wants ("Pick me up!", "Up, up!", "Can I have a cuddle?" or "Carry me?"). Halfway through he asks again, more pleading ("Pleeease pick me up!"). Pick him up and he says "Yay!" and snuggles happily; if nobody does within about 20 seconds, he gives a small disappointed "Aww..." and carries on,
+  - he gets shy, scoots back a little, peeks at you, then comes back for a nuzzle.
+
+  He can't climb onto a hand (his treads are too low for that), so he never pushes against it or pops a wheelie. If he finds no face and no hand within about 20 seconds he looks confused and gives up. Cliffs and being picked up stop it at once, as always.
+- The other endings speak too: "I like your hand!" with the nuzzle, a shy "hehe... hi" when he is shy, "Hold my hand!" with the hand hold, and "Where are you?" if he gives up. All in his normal voice, so the speech volume setting applies.
+- **"Pick me up!" on his own**: now and then, when he sees someone he knows close by while he is off the charger, he asks to be picked up (the same ask as above). At most once every 30 to 60 minutes, never in the first 10 minutes after he starts, never on the charger.
+- **He looks at you before taking a photo** (with wire-pod 1.1.1 or later): for "what am I holding?", "what's in my hand?" or "what do you see?" he first turns to you (where your voice came from, then your face) with a curious "ooh?", and only then counts down and takes the photo. For something you are holding he tips his head a little lower, at your hands. If he can't find a face within about 4 seconds he keeps facing where your voice came from. On the charger only his head moves; he never drives for this. App intent `intent_wally_look_at_person` (Param `holding` or `see`).
+- All of these have their own new animations and sounds.
+
+##### More new things
+
+- **Snake on his screen**: now and then (at most once an hour, never in the first 15 minutes, never within 3 minutes of someone talking to him) he plays a little game of snake on his own face screen, on or off the charger. He gets excited when it starts ("ooh, a game!"), every bite gets a little blip, and at the end he is proud (a great game or a new best), content, or a bit disappointed. No wheels, just his arm "pressing the buttons". The game is Anki's own snake; thanks to Victor-Rebuild / 1.6-rebuild (Switch-modder) for the score-sound and score-based-ending idea.
+- **"Hey Wally, power off" / "restart"** (wire-pod 1.1.1: "power off", "power down", "shut down", "turn off", "switch off" / "restart", "reboot", exact phrases only): he says goodnight (or "be right back!") with a little animation, then powers down cleanly or restarts. On the charger he may switch himself back on to charge, as Vector always does.
+- **Flashlight eyes**: when he looks for his charger in the dark his eyes turn bright white to light it up, then go back to your eye colour, whatever ends the search. If the first look in the dark finds nothing he has a second, longer one.
+- **High five looks for you first**: up to 3.5 s looking for your face, and it still works if he can't find one.
+- **Hands**: he reacts to a hand a bit quicker and more readily (faster drive, a hand held a bit higher counts too).
+- **More of Anki's own animations**: clips that shipped on Vector but were never played now turn up now and then as extra variants: a second timer-done beep, two more sleeping loops, an extra eyes-only idle, another pounce, another low-light charger search start, another happy petting ending, another eye-colour reaction and another "let me off the charger" ending.
+
+##### Fixed
+
+- The "pew" sound on every touch while petting is gone again (as Anki had it); the purring and the rest of petting stay.
+- **Voice was ignored after a fright.** After a big fright (for example a drop), the fright reaction could stay switched on with nothing left to do, so every "Hey Wally" and every command was dropped until he went back on the charger or restarted. It now always ends when its animation finishes, and has a time limit.
+- **Picking him up off the charger no longer counts as a drop.** A drop now needs a longer free fall followed by a landing bump. A snatch needs a hard jerk that lasts, and nothing counts in the first moments after he leaves the charger.
+- **Charger contact grace minute:** it now waits quietly as intended instead of starting over and over, and stops as soon as you talk to him.
+- **Eye size:** a clip is now judged Cozmo-size or Vector-size by its eyes across the whole clip, not just its first frame (often a blink), so no clip jumps size. With "large", wide-eyed clips are kept inside the screen instead of being cut off at the edges.
+- Safety net: his come-to-hand and laser-chase reactions end on their own if nothing is happening, so they can never block voice commands.
+
+##### From 1.6-claude
+
+These come from gdh's [1.6-claude](https://gitlab.com/gdh/victor-1.6-claude), adapted for WallyOS. Thank you, gdh!
+
+- **Speech glow:** while he talks, his back lights pulse with his syllables in his eye colour. Can be switched off on the wire-pod robot page.
+- **More dances:** sixteen new dance moves (arms up and down, head bobs, glides, rocks, spins, sways and steps), used by three new dances. Poses now hold until the next beat instead of snapping back. A new **light show** dance turns up now and then (at most every 10 minutes): new eye and back light colours on every beat. Anki's and Viccyware's dances all stay.
+- **Getting unstuck:** when his treads turn but he doesn't move, he now tries up to 18 gentle escapes (wiggles, shuffles, rocking, backing off, a little firmer each round) instead of full-speed bursts, and asks for help only if none work. Once free he keeps out of that spot for 3 minutes. The "held in my hand" stuck reaction no longer fires on the floor, and he no longer spins his treads for up to 30 seconds when he is stuck while turning to look at you after bumping something.
+- **Remote log** (off by default): he can stream his log to a log server on your network (for example a syslog server on TCP port 514). Set it on the wire-pod robot page as `address:port`. With it on, his log also gets a **vitals** line every minute (CPU, memory, every temperature sensor, battery voltage) and a line when a crash dump is written. Crash dumps stay on the robot.
+- **Network name:** besides `Vector-XXXX.local` he now also answers to a second name on your network, `Wally.local` by default. You can change it on the wire-pod robot page.
+- **End-of-question pause:** how long a pause ends your question (0.2 to 1.5 seconds, 0.6 by default) is a setting on the wire-pod robot page (for every robot on that wire-pod).
+
+##### Robot count
+
+Once a day, at a random time, WallyOS says "a robot is running WallyOS", so we can see how many there are: [bornaradusin.github.io/WallyOS/count](https://bornaradusin.github.io/WallyOS/count/). It sends only:
+
+- the WallyOS version,
+- the country of its internet connection (looked up when the message arrives; the address isn't stored),
+- an anonymous code that changes every day (so a robot is counted once a day). It can't be traced back to the robot.
+
+No name, serial number or IP address is stored. Addresses are only kept as salted hashes for the day, to stop fake counts. It is part of WallyOS and always on. Thanks to gdh for the idea.
+
+##### Leaner
+
+Removed, so there is less to load and nothing left that talks to old servers:
+
+- **Alexa** (Amazon's AVS SDK and its 26 libraries, about 5.9 MB). WallyOS talks to wire-pod, so Alexa sign-in is no longer offered on the robot.
+- **Anki's usage and crash reporting:** `vic-dasmgr` (150 KB) and the upload scripts `vic-crashuploader`, `vic-crashuploader-init`, `vic-log-uploader` and `vic-logmgr-upload` (about 11 KB), plus their settings files. They sent data to Anki's servers, which are gone, and no service started them any more. Crash dumps are still written on the robot, and the remote log reports them.
+
+Voice, wire-pod, the SDK, the robot's settings page and updates are not affected.
+
+SHA256SUMS 84
+wallyos-1.3.2.ota 229529600
+
 ## [WallyOS 1.3.1](https://github.com/bornaradusin/WallyOS/releases/tag/v1.3.1)
 
 *2026-12-22*
