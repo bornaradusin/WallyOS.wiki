@@ -116,14 +116,14 @@ intent (see [For developers](#for-developers)). They are saved on the robot.
 | Setting | Where | Choices |
 |---|---|---|
 | Speaking volume | **Volume** page, **Speaking** | Mute to High (also by voice, above) |
-| Screen brightness | **Screen** page | Auto (dims in a dark room), Low, Medium (default), High (WallyOS 1.3.0) |
-| Eye size | **Screen** page | Small, Medium, Normal (Vector's usual size), Large; applies to every animation (WallyOS 1.3.1) |
-| Smoother animations (60 fps) | **Animations** page | On or off (off by default); applies after a restart (WallyOS 1.2.0) |
-| Longest question | Robot page, **WallyOS extras** | 3 to 15 seconds (8 by default) (WallyOS 1.3.2) |
-| End-of-question pause | Robot page, **WallyOS extras** | 0.2 to 1.5 seconds (0.6 by default), for every robot on that wire-pod (WallyOS 1.3.2) |
-| Speech glow | Robot page, **WallyOS extras** | His back lights pulse while he talks; on or off (on by default) (WallyOS 1.3.2) |
-| Network name | Robot page, **WallyOS extras** | A second name on your network besides Vector-XXXX.local (Wally.local by default) (WallyOS 1.3.2) |
-| Remote log | Robot page, **WallyOS extras** | Sends his log to a log server on your network, `address:port` (off by default) (WallyOS 1.3.2) |
+| Screen brightness | **WallyOS extras**, Screen & eyes | Auto (dims in a dark room), Low, Medium (default), High (WallyOS 1.3.0) |
+| Eye size | **WallyOS extras**, Screen & eyes | Small, Medium, Normal (Vector's usual size), Large; applies to every animation (WallyOS 1.3.1) |
+| Smoother animations (60 fps) | **WallyOS extras**, Animations | On or off (off by default); applies after a restart (WallyOS 1.2.0) |
+| Longest question | **WallyOS extras** | 3 to 15 seconds (8 by default) (WallyOS 1.3.2) |
+| End-of-question pause | **WallyOS extras** | 0.2 to 1.5 seconds (0.6 by default), for every robot on that wire-pod (WallyOS 1.3.2) |
+| Speech glow | **WallyOS extras** | His back lights pulse while he talks; on or off (on by default) (WallyOS 1.3.2) |
+| Network name | **WallyOS extras** | A second name on your network besides Vector-XXXX.local (Wally.local by default) (WallyOS 1.3.2) |
+| Remote log | **WallyOS extras** | Sends his log to a log server on your network, `address:port` (off by default) (WallyOS 1.3.2) |
 
 ## Asking the AI
 

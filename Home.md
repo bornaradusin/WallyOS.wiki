@@ -41,7 +41,7 @@ hums, gasp, beatbox, "found you" and more.
 - **Speech glow** (1.3.2): his back lights pulse with his words while he talks.
 - **Better listening:** saying the wake word again, or pressing his button, while he's answering makes him listen again straight away.
 - **Smoother animations (60 fps), optional:** off by default, because it uses more power and makes him warmer. Turn it on or
-  off on the robot's **Animations** settings page in [my wire-pod build](https://github.com/bornaradusin/wire-pod) (1.0.7 or
+  off on the robot's **WallyOS extras** settings page in [my wire-pod build](https://github.com/bornaradusin/wire-pod) (1.0.7 or
   later), or with the app intent `intent_wally_fps60` (`on` / `off`). It's saved on the robot and applies after he restarts.
   Turn it off again if he runs warm.
 
