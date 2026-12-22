@@ -5,7 +5,7 @@
 **On this page:** [Features](#whats-new) · [Requirements](#requirements) · [Build and install](#install) · [Source](#source) · [Credits](#credits)
 
 WallyOS is custom firmware for the Anki / Digital Dream Labs **Vector** robot. It gives him a warmer, cuter personality:
-new behaviours and moods with their own sounds, amber-gold eyes, a solar-charge boot screen, and the wake word "Wally".
+new behaviours and moods with their own sounds, amber-gold eyes, a solar-charge boot screen, and the wake word "Hey Wally".
 
 It's built on [WireOS](https://github.com/os-vector/wire-os-victor) and brings over the playful features, animations and
 sounds of [Viccyware](https://github.com/The-Viccyware-Group/Viccyware), while keeping WireOS's voice, so he can still
@@ -37,7 +37,7 @@ hums, gasp, beatbox, "found you" and more.
 ### Look and feel
 - **Amber-gold eyes** by default (you can still pick any colour in the app).
 - **Solar charge boot screen** while he starts up.
-- **"Wally" wake word** built in, with higher sensitivity. A custom wake word you set yourself still takes priority.
+- **"Hey Wally" wake word** built in, with higher sensitivity (1.3.2 and later; earlier versions listen for "Wally"). A custom wake word you set yourself still takes priority.
 - **Better listening:** saying the wake word again, or pressing his button, while he's answering makes him listen again straight away.
 - **Smoother animations (60 fps), optional:** off by default, because it uses more power and makes him warmer. Turn it on or
   off on the robot's **Animations** settings page in [my wire-pod build](https://github.com/bornaradusin/wire-pod) (1.0.7 or
