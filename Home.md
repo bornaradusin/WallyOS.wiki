@@ -68,7 +68,7 @@ That only works on a robot already running WallyOS. From WireOS, give the full a
 for example:
 
 ```sh
-update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.1.1/wallyos-1.1.1.ota
+update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.2.1/wallyos-1.2.1.ota
 ```
 
 (Use the address of the `wallyos-….ota` file in the [newest release](https://github.com/bornaradusin/WallyOS/releases/latest).)
