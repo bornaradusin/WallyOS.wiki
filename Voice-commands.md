@@ -124,6 +124,12 @@ plays and sits on his charger:
   on the charger.
 - **Tricks (1.3.0):** pounces on a finger held about 5 cm in front of him when he's excited, looks where you look, and
   plays the cube spinner game with a working cube.
+- **Laser dot (1.3.1, not yet tested with a real laser pointer):** shine a red laser dot on the floor in front of him
+  while he's awake and off the charger. He stops to check it's really a laser, then chases it, pounces on it and
+  giggles. When it disappears he looks around for it, and he stops after a few seconds without it or after a minute
+  of play. He never follows it off a table edge, backs off when something is close in front of him, and ignores a
+  "dot" that never moves (a lamp reflection or a red light). Start it on purpose with the app intent
+  `intent_wally_laser` (below); he then looks down and searches for the dot for about 12 seconds.
 - **With you:** peekaboo, getting shy, wanting attention, copying you, sweet lines and compliments said to your face.
 - **New in 1.1.0, on his own:**
   - **Humming** while he drives around: a tune from his songbook (Can-Can, In the Hall of the Mountain King,
@@ -166,6 +172,7 @@ An app such as wire-pod can start these with an app intent (the voice commands w
 | Sing | `intent_wally_sing` |
 | Keepaway (needs a working cube) | `intent_play_keepaway` |
 | Screen brightness | `intent_wally_brightness` with `auto`, `low`, `medium` or `high` |
+| Chase the laser dot (1.3.1) | `intent_wally_laser` |
 
 ## Asking the AI
 

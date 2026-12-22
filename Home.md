@@ -24,7 +24,7 @@ Twenty new animations, each with its own sound, mixed in with Vector's own behav
 | **Idle** | Hiccups, stretches and yawns (also on the charger, using only his face and head) |
 | **On the charger** | Solar recharge (daytime only) |
 | **On his own** | Hums a tune while he drives, sneezes, chases his tail, sneaks around, admires himself in a mirror, plays air guitar, plays hide and seek ("Found you!"), and grumbles when his battery gets low |
-| **Tricks** | Pounces on a finger held in front of him, looks where you look, plays the cube spinner game |
+| **Tricks** | Pounces on a finger held in front of him, looks where you look, plays the cube spinner game, chases a laser dot on the floor (1.3.1, not yet tested with a real laser) |
 | **Voice games** | Sing, roll a dice, flip a coin, rock paper scissors, high five, count to ten, magic 8-ball, staring contest, play dead, beatbox, goodnight everyone (see [Voice commands](Voice-commands)) |
 
 Each behaviour has a cooldown, so they stay a nice surprise rather than a routine.
