@@ -164,7 +164,7 @@ volumes are saved on the robot and stay after a restart or an update.
 
 ### Reminders
 
-These are handled by the WallyOS wire-pod build (1.0.10 or later), so they work on any robot connected to it. They are
+These are handled by the WallyOS wire-pod build (1.1.0 or later), so they work on any robot connected to it. They are
 saved, so they survive a restart of wire-pod.
 
 | Say | What he does |
