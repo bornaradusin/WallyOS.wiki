@@ -72,8 +72,7 @@ WireOS voice keeps working.
 Once a day, at a random time, a WallyOS robot sends one small message so we can see how many robots run WallyOS:
 [the robot count page](https://bornaradusin.github.io/WallyOS/count/). It sends only the WallyOS version, the country
 (from the robot's time zone) and an anonymous code that changes every day. No name, serial number or IP address is
-stored; addresses are only kept as salted hashes for the day, to stop fake counts. It is on by default. To switch it
-off, open the robot's page in wire-pod, go to **WallyOS extras** and set **Robot count** to **Off**.
+stored; addresses are only kept as salted hashes for the day, to stop fake counts. It is part of WallyOS and always on.
 
 ## Requirements
 
