@@ -67,6 +67,14 @@ Cozmo-style face and eyes, extra reactions, games, singing, performances, behavi
 sleeping backpack lights and keepaway fixes. The sound banks are merged so every Viccyware sound plays *and* the
 WireOS voice keeps working.
 
+## Robot count
+
+Once a day, at a random time, a WallyOS robot sends one small message so we can see how many robots run WallyOS:
+[the robot count page](https://bornaradusin.github.io/WallyOS/count/). It sends only the WallyOS version, the country
+(from the robot's time zone) and an anonymous code that changes every day. No name, serial number or IP address is
+stored; addresses are only kept as salted hashes for the day, to stop fake counts. It is on by default. To switch it
+off, open the robot's page in wire-pod, go to **WallyOS extras** and set **Robot count** to **Off**.
+
 ## Requirements
 
 - A Vector with an unlocked (dev) bootloader, running the **WireOS 3.0.2.36d** base.
@@ -132,6 +140,7 @@ WallyOS's commits on top. Releases are packed on the official WireOS `3.0.2.36d`
 - **[Viccyware](https://github.com/The-Viccyware-Group/Viccyware)** by the Viccyware Group (Switch-modder, lrdsnow,
   thommomc and contributors): the features, animations and sounds brought over. Cherry-picked commits keep their original authors.
 - **[wire-pod](https://github.com/kercre123/wire-pod)**: the voice server.
+- **[1.6-claude](https://gitlab.com/gdh/victor-1.6-claude)** by gdh: speech glow, extra dances, stuck recovery, the remote log, the Alexa removal and the robot count idea, adapted for WallyOS.
 - **[wwiser](https://github.com/bnnm/wwiser)** by bnnm: used to inspect Wwise sound banks while merging them.
 
 WallyOS is a hobby project. It is not affiliated with Anki, Digital Dream Labs, the WireOS project or the Viccyware Group.
