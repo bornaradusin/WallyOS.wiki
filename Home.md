@@ -21,11 +21,11 @@ Twenty new animations, each with its own sound, mixed in with Vector's own behav
 | **With you** | Peekaboo, gets shy, copies you, tells you you're beautiful (with a giggle), says sweet things ("You make me happy!", "You're my favourite human!"), and sometimes asks for attention: "Pet me!" or "Pick me up, I need some love!" |
 | **Exploring** | Sniffs around, gets startled, daydreams, goes on patrol, tidies up, finds treasure, peeks at things curiously |
 | **Moods** | A happy wiggle after petting, a fist bump or a high five, grumbles when he's frustrated, gets lonely after about 45 minutes without seeing anyone, looks proud after docking on his charger |
-| **Idle** | Hiccups, stretches and yawns (also on the charger, using only his face and head) |
+| **Idle** | Hiccups, stretches and yawns (also on the charger, using only his face and head), plays snake on his face (1.3.2) |
 | **On the charger** | Solar recharge (daytime only) |
 | **On his own** | Hums a tune while he drives, sneezes, chases his tail, sneaks around, admires himself in a mirror, plays air guitar, plays hide and seek ("Found you!"), and grumbles when his battery gets low |
-| **Tricks** | Pounces on a finger held in front of him, looks where you look, plays the cube spinner game, chases a laser dot on the floor (1.3.1, not yet tested with a real laser) |
-| **Voice games** | Sing, roll a dice, flip a coin, rock paper scissors, high five, count to ten, magic 8-ball, staring contest, play dead, beatbox, goodnight everyone (see [Voice commands](Voice-commands)) |
+| **Tricks** | Pounces on a finger held in front of him, looks where you look, plays the cube spinner game, chases a laser dot on the floor (1.3.1, not yet tested with a real laser), comes to your hand and asks to be picked up (1.3.2) |
+| **Voice games** | Come to my hand, sing, roll a dice, flip a coin, rock paper scissors, high five, count to ten, magic 8-ball, staring contest, play dead, beatbox, goodnight everyone (see [Voice commands](Voice-commands)) |
 
 Each behaviour has a cooldown, so they stay a nice surprise rather than a routine.
 
@@ -38,6 +38,7 @@ hums, gasp, beatbox, "found you" and more.
 - **Amber-gold eyes** by default (you can still pick any colour in the app).
 - **Solar charge boot screen** while he starts up.
 - **"Hey Wally" wake word** built in, with higher sensitivity (1.3.2 and later; earlier versions listen for "Wally"). A custom wake word you set yourself still takes priority.
+- **Speech glow** (1.3.2): his back lights pulse with his words while he talks.
 - **Better listening:** saying the wake word again, or pressing his button, while he's answering makes him listen again straight away.
 - **Smoother animations (60 fps), optional:** off by default, because it uses more power and makes him warmer. Turn it on or
   off on the robot's **Animations** settings page in [my wire-pod build](https://github.com/bornaradusin/wire-pod) (1.0.7 or
@@ -60,6 +61,8 @@ hums, gasp, beatbox, "found you" and more.
 - **Faster start-up:** most animations are stored in a compact format, so he is ready in about half the time.
 - **No recordings:** no wake word or voice audio is saved on the robot; old recordings are cleared when he starts.
 - **Fixes:** shaking him in winter no longer crashes him, adding a face from wire-pod works, keepaway uses one correct copy.
+- **1.3.2:** hears you better (also while he drives), sees better in the dark, gets unstuck gently, answers to `Wally.local`
+  on your network, can send his log to a log server, and Alexa and Anki's old usage reporting are removed.
 - **Newer WireOS base:** faster camera processing and WireOS's newer toolchain and libraries.
 
 ### From Viccyware
