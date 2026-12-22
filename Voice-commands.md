@@ -119,7 +119,11 @@ plays and sits on his charger:
 
 - **On the charger:** solar recharge, soaking up the light (daytime only).
 - **Exploring:** treasure hunt, tidy-up sweep, sniffing around, getting startled, daydreaming, patrolling, a curious peek.
-- **Moods:** happy wiggle, grumpy huff, feeling lonely, feeling proud, hiccups, a stretch and a yawn.
+- **Moods:** happy wiggle (after petting, a fist bump or a high five), grumpy huff, feeling lonely (after about 45
+  minutes without seeing anyone), feeling proud (after docking), hiccups, a stretch and a yawn. Gentle ones also play
+  on the charger.
+- **Tricks (1.3.0):** pounces on a finger held about 5 cm in front of him when he's excited, looks where you look, and
+  plays the cube spinner game with a working cube.
 - **With you:** peekaboo, getting shy, wanting attention, copying you, sweet lines and compliments said to your face.
 - **New in 1.1.0, on his own:**
   - **Humming** while he drives around: a tune from his songbook (Can-Can, In the Hall of the Mountain King,
@@ -143,6 +147,25 @@ Voice-wise, WallyOS adds:
 - **Games and tricks:** sing, dice, coin, rock paper scissors, high five, count to ten, magic 8-ball, staring contest,
   play dead, beatbox and goodnight everyone (listed above).
 - **His own speaking volume:** "talk louder" / "talk quieter".
+
+### Starting actions from an app
+
+An app such as wire-pod can start these with an app intent (the voice commands work as before):
+
+| Action | App intent |
+|---|---|
+| Dance | `intent_imperative_dance` |
+| Explore | `explore_start` |
+| Go home | `intent_system_charger` |
+| Come here | `intent_imperative_come` |
+| Fist bump | `intent_play_fistbump` |
+| High five | `intent_wally_highfive` |
+| Roll a dice | `intent_wally_rolldice` |
+| Flip a coin | `intent_wally_flipcoin` |
+| Rock paper scissors | `intent_wally_rockpaperscissors` |
+| Sing | `intent_wally_sing` |
+| Keepaway (needs a working cube) | `intent_play_keepaway` |
+| Screen brightness | `intent_wally_brightness` with `auto`, `low`, `medium` or `high` |
 
 ## Asking the AI
 

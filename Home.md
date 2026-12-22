@@ -20,10 +20,11 @@ Twenty new animations, each with its own sound, mixed in with Vector's own behav
 |---|---|
 | **With you** | Peekaboo, gets shy, copies you, tells you you're beautiful (with a giggle), says sweet things ("You make me happy!", "You're my favourite human!"), and sometimes asks for attention: "Pet me!" or "Pick me up, I need some love!" |
 | **Exploring** | Sniffs around, gets startled, daydreams, goes on patrol, tidies up, finds treasure, peeks at things curiously |
-| **Moods** | A happy wiggle when he's happy, grumbles when he's frustrated, gets lonely when nobody's been around, looks proud when he's confident |
-| **Idle** | Hiccups, stretches and yawns |
+| **Moods** | A happy wiggle after petting, a fist bump or a high five, grumbles when he's frustrated, gets lonely after about 45 minutes without seeing anyone, looks proud after docking on his charger |
+| **Idle** | Hiccups, stretches and yawns (also on the charger, using only his face and head) |
 | **On the charger** | Solar recharge (daytime only) |
 | **On his own** | Hums a tune while he drives, sneezes, chases his tail, sneaks around, admires himself in a mirror, plays air guitar, plays hide and seek ("Found you!"), and grumbles when his battery gets low |
+| **Tricks** | Pounces on a finger held in front of him, looks where you look, plays the cube spinner game |
 | **Voice games** | Sing, roll a dice, flip a coin, rock paper scissors, high five, count to ten, magic 8-ball, staring contest, play dead, beatbox, goodnight everyone (see [Voice commands](Voice-commands)) |
 
 Each behaviour has a cooldown, so they stay a nice surprise rather than a routine.
@@ -44,9 +45,20 @@ hums, gasp, beatbox, "found you" and more.
   Turn it off again if he runs warm.
 
 ### Under the hood
+- **Screen brightness:** Auto, Low, Medium (default) or High, with the app intent `intent_wally_brightness`
+  (`auto` / `low` / `medium` / `high`). Auto dims his screen after about 30 seconds in a dark room. It's saved on the robot.
+- **Smarter driving:** better obstacle checks when planning a route, obstacles don't vanish from his map after one
+  misread, he stops a bit further from things, takes a quick look before driving up to something, and keeps clear of the
+  back of his charger. His driving animations move only a few centimetres, and only when nothing is close in front.
+- **Charger contact:** if the contact flickers while he charges, he waits up to a minute for it to come back instead of
+  wandering off half charged.
+- **Calmer at night:** after waking in the dark at night he reacts once and goes back to sleep.
+- **Music:** he only stops to listen for music when he has been still and quiet and the beat has lasted a few seconds,
+  never at night or on the charger in the dark.
+- **App actions:** fist bump, high five, dice, coin, rock paper scissors, sing, keepaway, dance, explore, go home and
+  come here can be started by an app (see [Voice commands](Voice-commands)).
 - **Faster start-up:** most animations are stored in a compact format, so he is ready in about half the time.
 - **No recordings:** no wake word or voice audio is saved on the robot; old recordings are cleared when he starts.
-- **Calmer on the charger:** after listening for music and hearing none, he waits 10 minutes before listening again.
 - **Fixes:** shaking him in winter no longer crashes him, adding a face from wire-pod works, keepaway uses one correct copy.
 - **Newer WireOS base:** faster camera processing and WireOS's newer toolchain and libraries.
 
