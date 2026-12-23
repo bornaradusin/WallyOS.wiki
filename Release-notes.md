@@ -2,6 +2,56 @@
 
 Every release, newest first. This page updates itself when a release is published; downloads are on the [releases page](https://github.com/bornaradusin/WallyOS/releases).
 
+## [WallyOS 1.3.4](https://github.com/bornaradusin/WallyOS/releases/tag/v1.3.4)
+
+*2026-12-23*
+
+WallyOS 1.3.4: messages from Home Assistant, voice commands come first, and a new system layer under WallyOS.
+
+##### Install
+
+- **Any Vector**: open the [WallyOS setup page](https://bornaradusin.github.io/WallyOS/setup/) in Chrome or Edge on a computer or Android phone. It pairs the robot, unlocks it if needed, installs WallyOS and connects it to wire-pod.
+- **Already on WallyOS**: nothing to do. He updates himself from this page.
+- **From WireOS**: SSH into the robot as root and run:
+
+  ```sh
+  update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.3.4/wallyos-1.3.4.ota
+  ```
+
+  It downloads and installs in a few minutes and restarts by itself.
+
+For the SSH install you need an **unlocked (dev)** Vector that already runs **WireOS**. Either way you need a voice server such as [wire-pod](https://github.com/kercre123/wire-pod) (or [this build of it](https://github.com/bornaradusin/wire-pod)). Your settings, wake word and robot identity are kept. To go back to WireOS, install WireOS's own update the same way.
+
+##### New
+
+- **Messages from Home Assistant**: he tells you a message came in, shows it in large letters in his eye colour, and offers to read it out.
+- **Announcements from Home Assistant**: a chime and a hop, then he reads it out.
+- Messages wait until he's done listening, and until morning unless urgent.
+- **Back-button options**: a single press can listen, run a Home Assistant action, mute, or tell the time and weather.
+- **Back-light packs**: lights from WallyOS, Anki, WireOS, Viccyware, purplOS, redOS, RainbOS and ClaudOS, or your own colour and pattern for each state.
+- Tells wire-pod when he falls asleep or wakes up, and his battery, CPU and head temperatures.
+- Shows the WallyOS version instead of the internal number.
+- **Voice commands come first**: pouncing, petting and flinches don't interrupt something you asked him to do.
+- **Back to your command after a scare**: after a fright like a cliff edge, he goes back to what you asked.
+- **Restarts by himself after a Bluetooth install.**
+- **New system layer** under WallyOS:
+  - zram: compressed memory, more headroom when memory runs short
+  - his own SSH host keys, made on first start (the root login key is unchanged)
+  - old crash reports deleted after 14 days
+  - leaner: no developer tools, smaller logs in memory
+  - automatic updates allowed
+
+##### Fixed
+
+- Face learning turned only a few degrees to look for the person.
+- Face learning could delete someone he already knew.
+
+##### Removed
+
+- Alexa leftovers removed completely (settings, console options, wake-word model, screens, animations and sounds)
+- Debug-log upload to Anki's old servers removed
+- No more Anki addresses: when no server is set, he looks for wire-pod, and the network check pings wire-pod
+
 ## [WallyOS 1.3.3](https://github.com/bornaradusin/WallyOS/releases/tag/v1.3.3)
 
 *2026-12-23*
