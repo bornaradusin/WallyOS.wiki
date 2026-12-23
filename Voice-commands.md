@@ -110,20 +110,20 @@ volumes are saved on the robot and stay after a restart or an update.
 
 ### Settings
 
-These aren't voice commands. Set them on the robot's settings pages in the WallyOS wire-pod build, or with an app
+These aren't voice commands. Set them on the robot's page in the WallyOS wire-pod build (Robots, then the robot), or with an app
 intent (see [For developers](#for-developers)). They are saved on the robot.
 
 | Setting | Where | Choices |
 |---|---|---|
-| Speaking volume | **Volume** page, **Speaking** | Mute to High (also by voice, above) |
-| Screen brightness | **WallyOS extras** | Auto (dims in a dark room), Low, Medium (default), High (WallyOS 1.3.0) |
-| Eye size | **WallyOS extras** | Small, Medium, Normal (Vector's usual size), Large; applies to every animation (WallyOS 1.3.1) |
-| Smoother animations (60 fps) | **WallyOS extras** | On or off (off by default); applies after a restart (WallyOS 1.2.0) |
-| Longest question | **WallyOS extras** | 3 to 15 seconds (8 by default) (WallyOS 1.3.2) |
-| End-of-question pause | **WallyOS extras** | 0.2 to 1.5 seconds (0.6 by default), for every robot on that wire-pod (WallyOS 1.3.2) |
-| Speech glow | **WallyOS extras** | His back lights pulse while he talks; on or off (on by default) (WallyOS 1.3.2) |
-| Network name | **WallyOS extras** | A second name on your network besides Vector-XXXX.local (Wally.local by default) (WallyOS 1.3.2) |
-| Remote log | **WallyOS extras** | Sends his log to a log server on your network, `address:port` (off by default) (WallyOS 1.3.2) |
+| Speaking volume | **Sound & speech** tab | Mute to High (also by voice, above) |
+| Screen brightness | **Screen & eyes** tab | Auto (dims in a dark room), Low, Medium (default), High (WallyOS 1.3.0) |
+| Eye size | **Screen & eyes** tab | Small, Medium, Normal (Vector's usual size), Large; applies to every animation (WallyOS 1.3.1) |
+| Smoother animations (60 fps) | **Screen & eyes** tab | On or off (off by default); applies after a restart (WallyOS 1.2.0) |
+| Longest question | **Listening** tab | 3 to 15 seconds (8 by default) (WallyOS 1.3.2) |
+| End-of-question pause | **Listening** tab | 0.2 to 1.5 seconds (0.6 by default), for every robot on that wire-pod (WallyOS 1.3.2) |
+| Speech glow | **Sound & speech** tab | His back lights pulse while he talks; on or off (on by default) (WallyOS 1.3.2) |
+| Network name | **Network & stats** tab | A second name on your network besides Vector-XXXX.local (Wally.local by default) (WallyOS 1.3.2) |
+| Remote log | **Network & stats** tab | wire-pod (the default; kept 7 days, shown on the **Log** page, WallyOS 1.3.3), Off, or your own log server as `address:port` (WallyOS 1.3.2) |
 
 ## Asking the AI
 
