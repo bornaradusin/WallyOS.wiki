@@ -2,6 +2,49 @@
 
 Every release, newest first. This page updates itself when a release is published; downloads are on the [releases page](https://github.com/bornaradusin/WallyOS/releases).
 
+## [WallyOS 1.3.3](https://github.com/bornaradusin/WallyOS/releases/tag/v1.3.3)
+
+*2026-12-23*
+
+WallyOS 1.3.3 gives Wally more of Anki's own sounds.
+
+##### Install
+
+- **Any Vector**: open the [WallyOS setup page](https://bornaradusin.github.io/WallyOS/setup/) in Chrome or Edge on a computer or Android phone. It pairs the robot, unlocks it if needed, installs WallyOS and connects it to wire-pod.
+- **Already on WallyOS**: nothing to do. He updates himself from this page.
+- **From WireOS**: SSH into the robot as root and run:
+
+  ```sh
+  update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.3.3/wallyos-1.3.3.ota
+  ```
+
+  It downloads and installs in a few minutes and restarts by itself.
+
+For the SSH install you need an **unlocked (dev)** Vector that already runs **WireOS**. Either way you need a voice server such as [wire-pod](https://github.com/kercre123/wire-pod) (or [this build of it](https://github.com/bornaradusin/wire-pod)). Your settings, wake word and robot identity are kept. To go back to WireOS, install WireOS's own update the same way.
+
+##### New
+
+- **More variety:** 40+ of Anki's own sounds that shipped on Vector but were never played (about 170 recordings) turn up every so often as extra choices next to the usual ones:
+  - Cozmo-style grumbles when he is annoyed
+  - a longer startled jolt of his treads
+  - waking-up sounds and a big yawn when he goes to sleep or stretches
+  - little counting chirps among the timer beeps
+  - laughs and groans when he wins or loses at blackjack, snake or the staring contest
+  - "off we go" and "here we are" while he explores
+  - sad sighs when his battery is low
+  - a curious "huh?" when he hears a sound
+  - happy squeaks while you pet him
+  - Cozmo's hiccup among his own hiccups
+- **Head and arm movements that were silent have sound.** 40 head and arm moves that Anki left without a sound play a matching Vector head or arm sound.
+- **Thinking:** while he waits for an answer he sometimes gives a quiet, short "hmm". It stops as soon as the answer arrives.
+- **Power off and restart** end with Vector's own power-off sound.
+- **Eyes:** about one in ten idle blinks, glances and squints uses Anki's extra eye sounds.
+- **Holiday lights:** from 1 December to 6 January he puts on Anki's holiday lights show by himself every one to three hours (off the charger).
+- wire-pod's robot page shows the settings saved on the robot.
+- His log goes to wire-pod, which keeps the last 7 days (Remote log: off or your own server also work).
+
+All of these are sounds and animations that were already on the robot; nothing extra is downloaded.
+
 ## [WallyOS 1.3.2](https://github.com/bornaradusin/WallyOS/releases/tag/v1.3.2)
 
 *2026-12-22*
