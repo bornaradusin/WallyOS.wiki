@@ -124,6 +124,8 @@ intent (see [For developers](#for-developers)). They are saved on the robot.
 | Speech glow | **Sound & speech** tab | His back lights pulse while he talks; on or off (on by default) (WallyOS 1.3.2) |
 | Network name | **Network & stats** tab | A second name on your network besides Vector-XXXX.local (Wally.local by default) (WallyOS 1.3.2) |
 | Remote log | **Network & stats** tab | wire-pod (the default; kept 7 days, shown on the **Log** page, WallyOS 1.3.3), Off, or your own log server as `address:port` (WallyOS 1.3.2) |
+| Back button | **Button & lights** tab | Listen (default), a Home Assistant action, Mute, or Time & weather (WallyOS 1.3.4) |
+| Back lights | **Button & lights** tab | A light pack (WallyOS by default, Anki, WireOS, Viccyware, purplOS, redOS, RainbOS, ClaudOS) or Custom: a colour and pattern per state (WallyOS 1.3.4) |
 
 ## Asking the AI
 

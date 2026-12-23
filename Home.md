@@ -2,7 +2,7 @@
 
 [Repository](https://github.com/bornaradusin/WallyOS) · [Downloads](https://github.com/bornaradusin/WallyOS/releases)
 
-**On this page:** [Features](#whats-new) · [Requirements](#requirements) · [Build and install](#install) · [Source](#source) · [Credits](#credits)
+**On this page:** [Features](#whats-new) · [Home Assistant](#home-assistant-134) · [Requirements](#requirements) · [Build and install](#install) · [Source](#source) · [Credits](#credits)
 
 WallyOS is custom firmware for the Anki / Digital Dream Labs **Vector** robot. It gives him a warmer, cuter personality:
 new behaviours and moods with their own sounds, amber-gold eyes, a solar-charge boot screen, and the wake word "Hey Wally".
@@ -63,7 +63,23 @@ hums, gasp, beatbox, "found you" and more.
 - **Fixes:** shaking him in winter no longer crashes him, adding a face from wire-pod works, keepaway uses one correct copy.
 - **1.3.2:** hears you better (also while he drives), sees better in the dark, gets unstuck gently, answers to `Wally.local`
   on your network, can send his log to a log server, and Alexa and Anki's old usage reporting are removed.
+- **1.3.4:** voice commands come before pouncing and other reactions, face learning looks around properly and
+  never deletes someone he knows, and he shows "WallyOS 1.3.4" instead of the internal version number.
 - **Newer WireOS base:** faster camera processing and WireOS's newer toolchain and libraries.
+
+### Home Assistant (1.3.4)
+With [my wire-pod build](https://github.com/bornaradusin/wire-pod) 1.2.0 or later and the
+[WallyOS integration](https://github.com/bornaradusin/wire-pod-homeassistant), each robot becomes a device in Home Assistant:
+- **Message:** he tells you a message came in, shows it in large letters in his eye colour, and offers to read it out.
+- **Announce:** a chime and a hop, then he reads it out. Messages wait until morning unless they're urgent.
+- **Sensors:** battery level and voltage; battery, CPU and head temperatures; charging, on charger, asleep, touched and picked up.
+- **Back button:** a single press can listen, run a Home Assistant script, scene or switch, mute, or tell the time and weather.
+- **Back lights:** light packs from WallyOS, Anki, WireOS, Viccyware, purplOS, redOS, RainbOS and ClaudOS, or your own
+  colour and pattern for each state.
+
+Install the integration from the Home Assistant Marketplace (custom repository
+`https://github.com/bornaradusin/wire-pod-homeassistant`), then add **WallyOS** under Settings → Devices & services with
+the access key from wire-pod's **Home Assistant** page.
 
 ### From Viccyware
 Cozmo-style face and eyes, extra reactions, games, singing, performances, behaviour tuning, no snoring at night,
