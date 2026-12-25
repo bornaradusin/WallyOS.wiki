@@ -7,9 +7,10 @@
 WallyOS is custom firmware for the Anki / Digital Dream Labs **Vector** robot. It gives him a warmer, cuter personality:
 new behaviours and moods with their own sounds, amber-gold eyes, a solar-charge boot screen, and the wake word "Hey Wally".
 
-It's built on [WireOS](https://github.com/os-vector/wire-os-victor) and brings over the playful features, animations and
-sounds of [Viccyware](https://github.com/The-Viccyware-Group/Viccyware), while keeping WireOS's voice, so he can still
-answer questions through [wire-pod](https://github.com/kercre123/wire-pod).
+It runs on its own Linux system, **WallyOS Linux**, with Wally's own programs on top. It started from
+[WireOS](https://github.com/os-vector/wire-os-victor)'s code, brings over the playful features, animations and sounds of
+[Viccyware](https://github.com/The-Viccyware-Group/Viccyware), and keeps the voice features, so he can still answer
+questions through [wire-pod](https://github.com/kercre123/wire-pod).
 
 ## What's new
 
@@ -65,7 +66,16 @@ hums, gasp, beatbox, "found you" and more.
   on your network, can send his log to a log server, and Alexa and Anki's old usage reporting are removed.
 - **1.3.4:** voice commands come before pouncing and other reactions, face learning looks around properly and
   never deletes someone he knows, and he shows "WallyOS 1.3.4" instead of the internal version number.
-- **Newer WireOS base:** faster camera processing and WireOS's newer toolchain and libraries.
+- **Newer toolchain:** faster camera processing and newer libraries.
+
+### WallyOS Linux
+WallyOS has its own Linux system ([wallyos-system](https://github.com/bornaradusin/wallyos-system)) under Wally's programs:
+- **Compressed memory (zram):** more headroom when memory runs short.
+- **Leaner:** release images leave out developer tools and kernel debug info, and the kernel copy in /boot is gone.
+- **Smaller logs in memory:** the journal's RAM copy is capped at 2 MB.
+- **Unique SSH keys:** every robot makes its own host keys on first start instead of sharing the same ones.
+- **Tidy:** crash reports older than 14 days are deleted automatically.
+- **Automatic updates** are on, so WallyOS keeps itself up to date.
 
 ### Home Assistant (1.3.4)
 With [my wire-pod build](https://github.com/bornaradusin/wire-pod) 1.2.0 or later and the
@@ -83,8 +93,8 @@ the access key from wire-pod's **Home Assistant** page.
 
 ### From Viccyware
 Cozmo-style face and eyes, extra reactions, games, singing, performances, behaviour tuning, no snoring at night,
-sleeping backpack lights and keepaway fixes. The sound banks are merged so every Viccyware sound plays *and* the
-WireOS voice keeps working.
+sleeping backpack lights and keepaway fixes. The sound banks are merged so every Viccyware sound plays *and* his
+voice keeps working.
 
 ## Ideas welcome
 
@@ -148,14 +158,19 @@ doesn't touch the base OS, boot partitions or the robot's identity.
 
 ## Source
 
-Everything is on `main`: WireOS up to commit `3cec4844` (November 2026, built with WireOS's newer toolchain) with
-WallyOS's commits on top. Releases are packed on the [WallyOS system layer](https://github.com/bornaradusin/wallyos-system), built from WireOS's base system. WireOS updates are taken from [WireOS](https://github.com/os-vector/wire-os-victor) directly.
+WallyOS has two parts:
+- **Wally's programs:** this repository, branch `main`. It started from WireOS's code and has taken its updates up to
+  commit `3cec4844` (November 2026).
+- **WallyOS Linux:** [wallyos-system](https://github.com/bornaradusin/wallyos-system), WallyOS's own Linux system with
+  its own optimisations, built with Yocto from WireOS's system build.
+
+Each release packs Wally's programs onto WallyOS Linux in one update.
 
 ## Credits
 
 - **[bornaradusin](https://github.com/bornaradusin)**: author of WallyOS (Wally's behaviours, sounds, animations, look, voice features and releases).
 - **Anki** and **Digital Dream Labs** created Vector and its original software.
-- **[WireOS](https://github.com/os-vector/wire-os-victor)** by Kerigan Creighton (kercre123) and contributors: the base of this project.
+- **[WireOS](https://github.com/os-vector/wire-os-victor)** by Kerigan Creighton (kercre123) and contributors: the code WallyOS started from.
 - **[Viccyware](https://github.com/The-Viccyware-Group/Viccyware)** by the Viccyware Group (Switch-modder, lrdsnow,
   thommomc and contributors): the features, animations and sounds brought over. Cherry-picked commits keep their original authors.
 - **[wire-pod](https://github.com/kercre123/wire-pod)**: the voice server.
