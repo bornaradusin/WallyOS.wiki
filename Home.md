@@ -95,7 +95,7 @@ stored; addresses are only kept as salted hashes for the day, to stop fake count
 
 ## Requirements
 
-- A Vector with an unlocked (dev) bootloader, running the **WireOS 3.0.2.36d** base.
+- Any Vector. The [setup page](https://bornaradusin.github.io/WallyOS/setup/) unlocks it if needed (this resets the robot).
 - A voice server: the standard [wire-pod](https://github.com/kercre123/wire-pod) works as is.
   [My wire-pod build](https://github.com/bornaradusin/wire-pod) adds a local Whisper option and listens until you've
   finished talking.
@@ -106,26 +106,22 @@ All voice commands are listed on the [Voice commands](Voice-commands) page.
 
 ## Install
 
-Download-and-install, no building needed. SSH into the robot as root and run:
+Download-and-install, no building needed. Pick one:
 
-```sh
-update-os latest
-```
+- **Any Vector:** open the [WallyOS setup page](https://bornaradusin.github.io/WallyOS/setup/) in Chrome or Edge on a
+  computer or Android phone. It pairs the robot, unlocks it if needed, installs WallyOS and connects it to wire-pod.
+- **With [my wire-pod build](https://github.com/bornaradusin/wire-pod):** open **Bot Setup** and follow **Set up WallyOS**.
+- **From WireOS over SSH:** log in as root and run `update-os` with the address of the `wallyos-….ota` file in the
+  [newest release](https://github.com/bornaradusin/WallyOS/releases/latest), for example:
 
-That only works on a robot already running WallyOS. From WireOS, give the full address of the newest release instead,
-for example:
+  ```sh
+  update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.3.4/wallyos-1.3.4.ota
+  ```
 
-```sh
-update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.2.1/wallyos-1.2.1.ota
-```
+  On a robot already running WallyOS, `update-os latest` is enough.
 
-(Use the address of the `wallyos-….ota` file in the [newest release](https://github.com/bornaradusin/WallyOS/releases/latest).)
-
-Easier: with [my wire-pod build](https://github.com/bornaradusin/wire-pod), open **Bot Setup** and follow
-**Set up WallyOS**. It checks what the robot runs, installs the newest WallyOS and finishes the setup for you.
-
-It downloads and installs in a few minutes and restarts by itself. Your settings, wake word and robot identity are kept.
-After that, WallyOS keeps itself up to date from [Releases](https://github.com/bornaradusin/WallyOS/releases).
+It installs in a few minutes and restarts by itself. An SSH or wire-pod install keeps your settings, wake word and robot
+identity. After that, WallyOS keeps itself up to date from [Releases](https://github.com/bornaradusin/WallyOS/releases).
 To go back to WireOS, install WireOS's own update the same way.
 
 ### Build it yourself
@@ -148,7 +144,7 @@ doesn't touch the base OS, boot partitions or the robot's identity.
 ## Source
 
 Everything is on `main`: WireOS up to commit `3cec4844` (November 2026, built with WireOS's newer toolchain) with
-WallyOS's commits on top. Releases are packed on the official WireOS `3.0.2.36d` base image. WireOS updates are taken from [WireOS](https://github.com/os-vector/wire-os-victor) directly.
+WallyOS's commits on top. Releases are packed on the [WallyOS system layer](https://github.com/bornaradusin/wallyos-system), built from WireOS's base system. WireOS updates are taken from [WireOS](https://github.com/os-vector/wire-os-victor) directly.
 
 ## Credits
 
