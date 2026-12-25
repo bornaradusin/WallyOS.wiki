@@ -4,8 +4,10 @@
 
 **On this page:** [Features](#whats-new) · [Home Assistant](#home-assistant-134) · [Ideas](#ideas-welcome) · [Requirements](#requirements) · [Build and install](#install) · [Source](#source) · [Credits](#credits)
 
-WallyOS is custom firmware for the Anki / Digital Dream Labs **Vector** robot. It gives him a warmer, cuter personality:
-new behaviours and moods with their own sounds, amber-gold eyes, a solar-charge boot screen, and the wake word "Hey Wally".
+WallyOS is custom firmware for the Anki / Digital Dream Labs **Vector** robot, and a complete firmware of its own:
+its own Linux system (WallyOS Linux), its own personality with new behaviours, moods, games and sounds, its own look
+(amber-gold eyes, a solar-charge boot screen, the wake word "Hey Wally"), and its own tools: a setup page for any
+Vector, automatic updates, a Home Assistant integration and a wire-pod build with WallyOS settings.
 
 It runs on its own Linux system, **WallyOS Linux**, with Wally's own programs on top. It started from
 [WireOS](https://github.com/os-vector/wire-os-victor)'s code, brings over the playful features, animations and sounds of
@@ -91,7 +93,7 @@ Install the integration from the Home Assistant Marketplace (custom repository
 `https://github.com/bornaradusin/wire-pod-homeassistant`), then add **WallyOS** under Settings → Devices & services with
 the access key from wire-pod's **Home Assistant** page.
 
-### From Viccyware
+### Brought over from Viccyware
 Cozmo-style face and eyes, extra reactions, games, singing, performances, behaviour tuning, no snoring at night,
 sleeping backpack lights and keepaway fixes. The sound banks are merged so every Viccyware sound plays *and* his
 voice keeps working.
