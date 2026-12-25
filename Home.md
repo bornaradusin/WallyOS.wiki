@@ -2,7 +2,7 @@
 
 [Repository](https://github.com/bornaradusin/WallyOS) · [Downloads](https://github.com/bornaradusin/WallyOS/releases)
 
-**On this page:** [Features](#whats-new) · [Home Assistant](#home-assistant-134) · [Requirements](#requirements) · [Build and install](#install) · [Source](#source) · [Credits](#credits)
+**On this page:** [Features](#whats-new) · [Home Assistant](#home-assistant-134) · [Ideas](#ideas-welcome) · [Requirements](#requirements) · [Build and install](#install) · [Source](#source) · [Credits](#credits)
 
 WallyOS is custom firmware for the Anki / Digital Dream Labs **Vector** robot. It gives him a warmer, cuter personality:
 new behaviours and moods with their own sounds, amber-gold eyes, a solar-charge boot screen, and the wake word "Hey Wally".
@@ -85,6 +85,11 @@ the access key from wire-pod's **Home Assistant** page.
 Cozmo-style face and eyes, extra reactions, games, singing, performances, behaviour tuning, no snoring at night,
 sleeping backpack lights and keepaway fixes. The sound banks are merged so every Viccyware sound plays *and* the
 WireOS voice keeps working.
+
+## Ideas welcome
+
+Have an idea for something new Wally could do? [Open an issue](https://github.com/bornaradusin/WallyOS/issues/new)
+and describe it. Feature ideas, new behaviours and bug reports are all welcome.
 
 ## Robot count
 
