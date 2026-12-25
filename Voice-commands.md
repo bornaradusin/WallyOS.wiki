@@ -43,7 +43,7 @@ Notes:
 | **Who am I?** | "What's my name?" / "Who am I?" / *"Do you remember me?"* | Anki |
 | **Look at me** | "Look at me" / *"Face me"* | Anki |
 | **Take a photo** | "Take a photo" / "Take a picture of me" / *"Take a selfie"* / *"Say cheese"* | Anki |
-| **Come here** | "Come here" / *"Come over here"* | Anki |
+| **Come here** (WallyOS 1.3.5 adds an eager start, a happy hello and sometimes "Coming!" or "Here I am!") | "Come here" / *"Come over here"* | Anki |
 | **Forward** | "Move forward" / *"Go straight"* | Anki |
 | **Back up** | "Back up" / *"Reverse"* (on its own) | Anki |
 | **Turn** | "Turn left" / "Turn right" | Anki |
@@ -88,6 +88,20 @@ Notes:
 | **Beatbox** | "Beatbox" / "Drop a beat" | WallyOS |
 | **Play dead** | "Play dead" | WallyOS |
 | **Goodnight everyone** (waves, then goes to bed) | "Goodnight everyone" / "Say goodnight" | WallyOS |
+| **Hide and seek** (covers his eyes, counts, then comes looking for you) | "Let's play hide and seek" | WallyOS 1.3.5 |
+| **Cheer** (pom-pom arms, a cheer and a happy spin) | "Cheer for me" | WallyOS 1.3.5 |
+| **Birthday** (confetti, a party spin and Happy Birthday) | "It's my birthday" | WallyOS 1.3.5 |
+| **Freeze** (stops dead with frozen eyes, then wobbles back to life) | "Freeze!" | WallyOS 1.3.5 |
+| **Kiss** (a wink, a smooch and heart eyes) | "Give me a kiss" | WallyOS 1.3.5 |
+| **Fire truck** (his fire truck siren) | "Be a fire truck" | WallyOS 1.3.5 |
+| **Animal impressions** | "Be a dog" / "Be a cat" / "Do an animal" | WallyOS 1.3.5 |
+| **Workout** (lifts weights with his arm, strong or tired depending on his mood and battery) | "Let's work out" | WallyOS 1.3.5 |
+| **Snack** (munches a pretend snack) | "Are you hungry?" | WallyOS 1.3.5 |
+| **Wild West whistle** (a cowboy tune with a dance and cowboys on his screen) | "How does the wild west sound?" | WallyOS 1.3.5 |
+| **Formula One** (revs like an F1 car, the screen rushes past behind his eyes, a flick on every gear shift) | "How does formula one sound?" | WallyOS 1.3.5 |
+| **How bad are you?** (red devil eyes with little horns, and he says it twice) | "How bad are you?" | WallyOS 1.3.5 |
+| **Bless you** (no wake word; he thanks you) | "Bless you", right after he sneezes | WallyOS 1.3.5 |
+| **Boo** (no wake word; the fright cures his hiccups) | "Boo!", while he has the hiccups | WallyOS 1.3.5 |
 | **Voice louder** (only his voice) | "Talk louder" / "Speak up" | WallyOS |
 | **Voice quieter** (only his voice) | "Talk quieter" / "Speak softer" | WallyOS |
 | **Power off** (says goodnight, then switches off) | "Power off" / "Power down" / "Shut down" / "Turn off" / "Switch off" (exact phrase) | WallyOS 1.3.2 |
@@ -95,6 +109,13 @@ Notes:
 | **Set a reminder** | "Remind me to take the washing out in 20 minutes" / "Remind me at 5 pm to call mum" / "Remind me tomorrow at 9 to water the plants" | wire-pod (WallyOS) |
 | **My reminders** | "What are my reminders?" / "Do I have any reminders?" | wire-pod (WallyOS) |
 | **Cancel reminders** | "Cancel my reminders" | wire-pod (WallyOS) |
+
+### New phrases in WallyOS 1.3.5
+
+The 1.3.5 commands need the [WallyOS wire-pod build](https://github.com/bornaradusin/wire-pod) 1.2.2 or later. Version
+1.2.1 brought hide and seek, cheer, birthday, freeze, kiss, fire truck, the animals, workout, snack, bless you and boo;
+1.2.2 adds the Wild West, Formula One and "how bad are you" phrases. "Bless you" and "boo!" work without the wake word,
+but only right after he sneezes or while he has the hiccups.
 
 ### Reminders
 
@@ -125,6 +146,7 @@ intent (see [For developers](#for-developers)). They are saved on the robot.
 | Network name | **Network & stats** tab | A second name on your network besides Vector-XXXX.local (Wally.local by default) (WallyOS 1.3.2) |
 | Remote log | **Network & stats** tab | wire-pod (the default; kept 7 days, shown on the **Log** page, WallyOS 1.3.3), Off, or your own log server as `address:port` (WallyOS 1.3.2) |
 | Back button | **Button & lights** tab | Listen (default), a Home Assistant action, Mute, or Time & weather (WallyOS 1.3.4) |
+| Habitat mode | **Button & lights** tab | On: white lines on the floor or desk are his edge; Off (default): lines mean nothing (WallyOS 1.3.5, wire-pod 1.2.1) |
 | Back lights | **Button & lights** tab | A light pack (WallyOS by default, Anki, WireOS, Viccyware, purplOS, redOS, RainbOS, ClaudOS) or Custom: a colour and pattern per state (WallyOS 1.3.4) |
 
 ## Asking the AI
