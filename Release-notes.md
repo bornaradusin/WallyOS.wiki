@@ -2,6 +2,42 @@
 
 Every release, newest first. This page updates itself when a release is published; downloads are on the [releases page](https://github.com/bornaradusin/WallyOS/releases).
 
+## [WallyOS 1.3.6](https://github.com/bornaradusin/WallyOS/releases/tag/v1.3.6)
+
+*2026-12-26*
+
+WallyOS 1.3.6: bedtime and wake-up time, sound and animation style switches, and power buttons in wire-pod.
+
+Use wire-pod 1.2.5 or newer for the new settings.
+
+##### Install
+
+- **Any Vector**: open the [WallyOS setup page](https://bornaradusin.github.io/WallyOS/setup/) in Chrome or Edge on a computer or Android phone. It pairs the robot, unlocks it if needed, installs WallyOS and connects it to wire-pod.
+- **Already on WallyOS**: nothing to do. He updates himself from this page.
+- **From WireOS**: SSH into the robot as root and run:
+
+  ```sh
+  update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.3.6/wallyos-1.3.6.ota
+  ```
+
+  It downloads and installs in a few minutes and restarts by itself.
+
+For the SSH install you need an **unlocked (dev)** Vector that already runs **WireOS**. Either way you need a voice server such as [wire-pod](https://github.com/kercre123/wire-pod) (or [this build of it](https://github.com/bornaradusin/wire-pod)). Your settings, wake word and robot identity are kept. To go back to WireOS, install WireOS's own update the same way.
+
+##### New
+
+- Bedtime and wake-up time: at bedtime he goes to his charger and sleeps, and noises, pokes or the lights don't wake him before the wake-up time. "Hey Wally" and touching him still do. Set them under Sleep & behaviour in wire-pod.
+- Style switches: turn the Viccyware or WallyOS animations and sounds on or off. Vector's own are always on. Turn on Test features under Robot & network in wire-pod to see them.
+- Restart and Power off buttons in wire-pod, under Robot & network.
+- Robot count three times a day, so a robot that updated overnight shows its new version the same day.
+
+##### Fixed
+
+- "How bad are you?" showed dark yellow devil eyes instead of red.
+- The Wild West sunset was drawn in his eye colour.
+- His eyes were drawn over the dice, coin, rock paper scissors, magic 8-ball, play dead and solar panel pictures.
+- Pictures on his face were too dark.
+
 ## [WallyOS 1.3.5](https://github.com/bornaradusin/WallyOS/releases/tag/v1.3.5)
 
 *2026-12-26*
