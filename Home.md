@@ -2,7 +2,7 @@
 
 [Repository](https://github.com/bornaradusin/WallyOS) · [Downloads](https://github.com/bornaradusin/WallyOS/releases)
 
-**On this page:** [Features](#whats-new) · [Habitat mode](#habitat-mode-135) · [Home Assistant](#home-assistant-134) · [Ideas](#ideas-welcome) · [Requirements](#requirements) · [Build and install](#install) · [Source](#source) · [Credits](#credits)
+**On this page:** [Features](#whats-new) · [Habitat mode](#habitat-mode-135) · [Bedtime](#bedtime-and-wake-up-time-136) · [Style switches](#style-switches-136) · [Home Assistant](#home-assistant-134) · [Ideas](#ideas-welcome) · [Requirements](#requirements) · [Build and install](#install) · [Source](#source) · [Credits](#credits)
 
 WallyOS is custom firmware for the Anki / Digital Dream Labs **Vector** robot, and a complete firmware of its own:
 its own Linux system (WallyOS Linux), its own personality with new behaviours, moods, games and sounds, its own look
@@ -104,13 +104,15 @@ hums, gasp, beatbox, "found you" and more. Since 1.3.5 his own sounds play at th
   the search again); the setup page skips the install when he already runs the newest WallyOS; a "don't auto-update"
   setting left over from another firmware is cleared once; his left and right eyes mirror each other in all of his own
   animations.
+- **1.3.6:** pictures on his face (devil eyes, the Wild West sunset) show in their own colours at full brightness, and his
+  eyes move off screen while a picture shows.
 - **Runs cooler (1.3.5):** he looks for faces once a second when nobody is around and five times a second when someone
   is in view, and does less work while idle, so he runs cooler awake and asleep.
 - **Newer toolchain:** faster camera processing and newer libraries.
 
 ### WallyOS Linux
 WallyOS has its own Linux system ([wallyos-system](https://github.com/bornaradusin/wallyos-system)) under Wally's programs.
-Its releases are named after the robot software they are built on: WallyOS 1.3.5 uses **WallyOS System 3.0.2.122d**.
+Its releases are named after the robot software they are built on: WallyOS 1.3.6 uses **WallyOS System 3.0.2.122d**.
 - **Firmware name:** the system itself is called WallyOS.
 - **Compressed memory (zram):** more headroom when memory runs short.
 - **Leaner:** release images leave out developer tools and kernel debug info, and the kernel copy in /boot is gone.
@@ -124,7 +126,25 @@ For a desk or floor with white lines and no walls. With Habitat mode on, white l
 anywhere else and backs off when he reaches a line, except on the way to his charger. With it off, lines mean nothing.
 
 Turn it on or off on the robot's page in [my wire-pod build](https://github.com/bornaradusin/wire-pod) (1.2.1 or later):
-Robots, then the robot, **Button & lights** tab, **Habitat mode**: On or Off. It's saved on the robot.
+Robots, then the robot, **Sleep & behaviour** tab, **Habitat mode**: On or Off. It's saved on the robot.
+
+### Bedtime and wake-up time (1.3.6)
+At bedtime he goes to his charger and sleeps. Until the wake-up time, noises, pokes and the lights coming on don't wake
+him and he doesn't get up to look for people; "Hey Wally", touching him, picking him up, timers and messages still do.
+At the wake-up time he gets up by himself. With no bedtime set he keeps his usual night (21:00 to 07:00).
+
+Set it on the robot's page in [my wire-pod build](https://github.com/bornaradusin/wire-pod) (1.2.5 or later):
+**Sleep & behaviour** tab, **Bedtime** and **Wake-up time**. The **Robot & network** tab has **Restart** and
+**Power off** buttons, each asks first.
+
+### Style switches (1.3.6)
+Wally's animations and sounds come from three places: Vector's own (through WireOS), Viccyware's Cozmo-like ones and
+WallyOS's own. The **Viccyware** and **WallyOS** switches turn those groups on or off; Vector's own are always on. With
+a style off he picks from the rest, and a moment that only has animations of styles that are off plays as before.
+Changes show within a second, no restart.
+
+They are a test feature: on the robot's page in wire-pod 1.2.5 or later, turn on **Test features** on the
+**Robot & network** tab, then open the **Test features** tab.
 
 ### Home Assistant (1.3.4)
 With [my wire-pod build](https://github.com/bornaradusin/wire-pod) 1.2.0 or later and the
@@ -154,9 +174,9 @@ and describe it. Feature ideas, new behaviours and bug reports are all welcome.
 
 ## Robot count
 
-Once a day, at a random time, a WallyOS robot sends one small message so we can see how many robots run WallyOS:
+Three times a day, at a random time, a WallyOS robot sends one small message so we can see how many robots run WallyOS:
 [the robot count page](https://bornaradusin.github.io/WallyOS/count/). It sends only the WallyOS version, the country
-(of its internet connection; the address isn't stored) and an anonymous code that changes every day. No name, serial number or IP address is
+(of its internet connection; the address isn't stored) and an anonymous code that changes every day, so each robot counts once a day. No name, serial number or IP address is
 stored; addresses are only kept as salted hashes for the day, to stop fake counts. It is part of WallyOS and always on.
 
 ## Requirements
@@ -167,6 +187,7 @@ stored; addresses are only kept as salted hashes for the day, to stop fake count
   finished talking. For all of WallyOS 1.3.5's voice phrases use it at version **1.2.2 or later** (1.2.1 brought most
   of them and the Habitat mode switch; 1.2.2 adds "how does the wild west sound", "how does formula one sound" and
   "how bad are you"). Use **1.2.3 or later** for the lighter Home Assistant link; 1.2.2 still works, just without that saving.
+  Use **1.2.5 or later** for WallyOS 1.3.6's bedtime, style switches and Restart / Power off buttons.
 
 ## Voice commands
 
@@ -183,7 +204,7 @@ Download-and-install, no building needed. Pick one:
   [newest release](https://github.com/bornaradusin/WallyOS/releases/latest), for example:
 
   ```sh
-  update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.3.5/wallyos-1.3.5.ota
+  update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.3.6/wallyos-1.3.6.ota
   ```
 
   On a robot already running WallyOS, `update-os latest` is enough.
