@@ -104,6 +104,8 @@ hums, gasp, beatbox, "found you" and more. Since 1.3.5 his own sounds play at th
   the search again); the setup page skips the install when he already runs the newest WallyOS; a "don't auto-update"
   setting left over from another firmware is cleared once; his left and right eyes mirror each other in all of his own
   animations.
+- **Runs cooler (1.3.5):** he looks for faces once a second when nobody is around and five times a second when someone
+  is in view, and does less work while idle, so he runs cooler awake and asleep.
 - **Newer toolchain:** faster camera processing and newer libraries.
 
 ### WallyOS Linux
@@ -130,6 +132,8 @@ With [my wire-pod build](https://github.com/bornaradusin/wire-pod) 1.2.0 or late
 - **Message:** he tells you a message came in, shows it in large letters in his eye colour, and offers to read it out.
 - **Announce:** a chime and a hop, then he reads it out. Messages wait until morning unless they're urgent.
 - **Sensors:** battery level and voltage; battery, CPU and head temperatures; charging, on charger, asleep, touched and picked up.
+  Since WallyOS 1.3.5 he sends touched, picked up, charging and on charger himself when they change, so wire-pod 1.2.3
+  or later no longer keeps a busy connection open to him.
 - **Back button:** a single press can listen, run a Home Assistant script, scene or switch, mute, or tell the time and weather.
 - **Back lights:** light packs from WallyOS, Anki, WireOS, Viccyware, purplOS, redOS, RainbOS and ClaudOS, or your own
   colour and pattern for each state.
@@ -162,7 +166,7 @@ stored; addresses are only kept as salted hashes for the day, to stop fake count
   [My wire-pod build](https://github.com/bornaradusin/wire-pod) adds a local Whisper option and listens until you've
   finished talking. For all of WallyOS 1.3.5's voice phrases use it at version **1.2.2 or later** (1.2.1 brought most
   of them and the Habitat mode switch; 1.2.2 adds "how does the wild west sound", "how does formula one sound" and
-  "how bad are you").
+  "how bad are you"). Use **1.2.3 or later** for the lighter Home Assistant link; 1.2.2 still works, just without that saving.
 
 ## Voice commands
 
