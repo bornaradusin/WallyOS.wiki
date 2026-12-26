@@ -2,6 +2,39 @@
 
 Every release, newest first. This page updates itself when a release is published; downloads are on the [releases page](https://github.com/bornaradusin/WallyOS/releases).
 
+## [WallyOS 1.3.7](https://github.com/bornaradusin/WallyOS/releases/tag/v1.3.7)
+
+*2026-12-26*
+
+WallyOS 1.3.7: one-click updates from wire-pod, scan lines and face overlays.
+
+Use wire-pod 1.2.7 or newer for the new settings.
+
+##### Install
+
+- **Any Vector**: open the [WallyOS setup page](https://bornaradusin.github.io/WallyOS/setup/) in Chrome or Edge on a computer or Android phone. It pairs the robot, unlocks it if needed, installs WallyOS and connects it to wire-pod.
+- **Already on WallyOS**: nothing to do. He updates himself from this page.
+- **From WireOS**: SSH into the robot as root and run:
+
+  ```sh
+  update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.3.7/wallyos-1.3.7.ota
+  ```
+
+  It downloads and installs in a few minutes and restarts by itself.
+
+For the SSH install you need an **unlocked (dev)** Vector that already runs **WireOS**. Either way you need a voice server such as [wire-pod](https://github.com/kercre123/wire-pod) (or [this build of it](https://github.com/bornaradusin/wire-pod)). Your settings, wake word and robot identity are kept. To go back to WireOS, install WireOS's own update the same way.
+
+##### New
+
+- Update button in wire-pod, under Robot & network: when a newer WallyOS is out, one click and he downloads and installs it straight away, then restarts by himself on the new version. wire-pod shows the progress. If something on the robot stops updates (a developer install or an update-off file), wire-pod says what.
+- Scan lines setting in wire-pod, under Screen & eyes: off, faint, light or normal.
+- Face overlay setting in wire-pod, under Screen & eyes: a picture inside his eyes that moves with them: pride flags, a frog, a rainbow, a galaxy, or your own 184 x 96 picture, with its opacity. Overlays from WireOS.
+- Home Assistant (WallyOS integration 1.2.0): his WallyOS update with Install, scan lines and face overlay.
+
+##### Fixed
+
+- When he already ran the newest version, every update check was logged as a failed download.
+
 ## [WallyOS 1.3.6](https://github.com/bornaradusin/WallyOS/releases/tag/v1.3.6)
 
 *2026-12-26*
