@@ -2,7 +2,7 @@
 
 [Repository](https://github.com/bornaradusin/WallyOS) · [Downloads](https://github.com/bornaradusin/WallyOS/releases)
 
-**On this page:** [Features](#whats-new) · [Habitat mode](#habitat-mode-135) · [Bedtime](#bedtime-and-wake-up-time-136) · [Style switches](#style-switches-136) · [Home Assistant](#home-assistant-134) · [Ideas](#ideas-welcome) · [Requirements](#requirements) · [Build and install](#install) · [Source](#source) · [Credits](#credits)
+**On this page:** [Features](#whats-new) · [Habitat mode](#habitat-mode-135) · [Bedtime](#bedtime-and-wake-up-time-136) · [Style switches](#style-switches-136) · [Scan lines and face overlays](#scan-lines-and-face-overlays-137) · [Update button](#update-button-137) · [Home Assistant](#home-assistant-134) · [Ideas](#ideas-welcome) · [Requirements](#requirements) · [Build and install](#install) · [Source](#source) · [Credits](#credits)
 
 WallyOS is custom firmware for the Anki / Digital Dream Labs **Vector** robot, and a complete firmware of its own:
 its own Linux system (WallyOS Linux), its own personality with new behaviours, moods, games and sounds, its own look
@@ -112,14 +112,15 @@ hums, gasp, beatbox, "found you" and more. Since 1.3.5 his own sounds play at th
 
 ### WallyOS Linux
 WallyOS has its own Linux system ([wallyos-system](https://github.com/bornaradusin/wallyos-system)) under Wally's programs.
-Its releases are named after the robot software they are built on: WallyOS 1.3.6 uses **WallyOS System 3.0.2.122d**.
+Its releases are named after the robot software they are built on: WallyOS 1.3.7 uses **WallyOS System 3.0.2.122d**.
 - **Firmware name:** the system itself is called WallyOS.
 - **Compressed memory (zram):** more headroom when memory runs short.
 - **Leaner:** release images leave out developer tools and kernel debug info, and the kernel copy in /boot is gone.
 - **Smaller logs in memory:** the journal's RAM copy is capped at 2 MB.
 - **Unique SSH keys:** every robot makes its own host keys on first start instead of sharing the same ones.
 - **Tidy:** crash reports older than 14 days are deleted automatically.
-- **Automatic updates** are on, so WallyOS keeps itself up to date.
+- **Automatic updates** are on, so WallyOS keeps itself up to date. Since 1.3.7, one click on **Update** in wire-pod gets a
+  new version straight away.
 
 ### Habitat mode (1.3.5)
 For a desk or floor with white lines and no walls. With Habitat mode on, white lines are his edge: he stays as playful as
@@ -146,6 +147,23 @@ Changes show within a second, no restart.
 They are a test feature: on the robot's page in wire-pod 1.2.5 or later, turn on **Test features** on the
 **Robot & network** tab, then open the **Test features** tab.
 
+### Scan lines and face overlays (1.3.7)
+On the robot's page in wire-pod 1.2.6 or later, **Screen & eyes** tab:
+- **Scan lines:** off, faint, light or normal (normal is Vector's usual look).
+- **Face overlay:** a picture inside his eyes that moves with them: the lesbian, gay, bi, trans and pan flags, a frog, a
+  rainbow, a galaxy (all from WireOS), or **My picture**: upload your own 184 x 96 JPEG. The **opacity** slider sets how
+  strongly it shows.
+
+Changes show straight away, no restart.
+
+### Update button (1.3.7)
+WallyOS looks for updates by itself every hour and installs them; the new version starts at his next restart. On the
+robot's page in wire-pod 1.2.7 or later, **Robot & network** tab, **WallyOS update** shows his version and the newest
+release. The **Update** button is greyed out while he runs the newest. When a newer one is out, one click and he
+downloads and installs it, then restarts by himself on the new version; the button shows the progress. **Check now**
+looks on GitHub again. If something on the robot stops updates (a developer install or an update-off file), wire-pod
+says what.
+
 ### Home Assistant (1.3.4)
 With [my wire-pod build](https://github.com/bornaradusin/wire-pod) 1.2.0 or later and the
 [WallyOS integration](https://github.com/bornaradusin/wire-pod-homeassistant), each robot becomes a device in Home Assistant:
@@ -157,6 +175,9 @@ With [my wire-pod build](https://github.com/bornaradusin/wire-pod) 1.2.0 or late
 - **Back button:** a single press can listen, run a Home Assistant script, scene or switch, mute, or tell the time and weather.
 - **Back lights:** light packs from WallyOS, Anki, WireOS, Viccyware, purplOS, redOS, RainbOS and ClaudOS, or your own
   colour and pattern for each state.
+- **Settings** (integration 1.2.0, wire-pod 1.2.6): Habitat mode, the style switches, bedtime and wake-up time, scan lines,
+  face overlay and its opacity, and **Restart** and **Power off** buttons.
+- **WallyOS update** (integration 1.2.0, WallyOS 1.3.7): his version and the newest release; **Install** updates him in one go, restart included.
 
 Install the integration from the Home Assistant Marketplace (custom repository
 `https://github.com/bornaradusin/wire-pod-homeassistant`), then add **WallyOS** under Settings → Devices & services with
@@ -195,7 +216,8 @@ stored; addresses are only kept as salted hashes for the day, to stop fake count
   finished talking. For all of WallyOS 1.3.5's voice phrases use it at version **1.2.2 or later** (1.2.1 brought most
   of them and the Habitat mode switch; 1.2.2 adds "how does the wild west sound", "how does formula one sound" and
   "how bad are you"). Use **1.2.3 or later** for the lighter Home Assistant link; 1.2.2 still works, just without that saving.
-  Use **1.2.5 or later** for WallyOS 1.3.6's bedtime, style switches and Restart / Power off buttons.
+  Use **1.2.5 or later** for WallyOS 1.3.6's bedtime, style switches and Restart / Power off buttons, and **1.2.7 or later**
+  for WallyOS 1.3.7's scan lines, face overlays and Update button.
 
 ## Voice commands
 
@@ -212,7 +234,7 @@ Download-and-install, no building needed. Pick one:
   [newest release](https://github.com/bornaradusin/WallyOS/releases/latest), for example:
 
   ```sh
-  update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.3.6/wallyos-1.3.6.ota
+  update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.3.7/wallyos-1.3.7.ota
   ```
 
   On a robot already running WallyOS, `update-os latest` is enough.
