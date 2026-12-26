@@ -167,10 +167,18 @@ Cozmo-style face and eyes, extra reactions, games, singing, performances, behavi
 sleeping backpack lights and keepaway fixes. The sound banks are merged so every Viccyware sound plays *and* his
 voice keeps working.
 
-## Ideas welcome
+## Community
 
-Have an idea for something new Wally could do? [Open an issue](https://github.com/bornaradusin/WallyOS/issues/new)
-and describe it. Feature ideas, new behaviours and bug reports are all welcome.
+Join the [Discussions](https://github.com/bornaradusin/WallyOS/discussions):
+- **[Ideas](https://github.com/bornaradusin/WallyOS/discussions/categories/ideas):** suggest something new for Wally,
+  and give a thumbs up to the ideas you'd like most.
+- **[Q&A](https://github.com/bornaradusin/WallyOS/discussions/categories/q-a):** help with setup, wire-pod or anything
+  that isn't a bug.
+- **[Show and tell](https://github.com/bornaradusin/WallyOS/discussions/categories/show-and-tell):** photos, videos and
+  fun things your robot did.
+- **[Announcements](https://github.com/bornaradusin/WallyOS/discussions/categories/announcements):** every new release.
+
+Something broken? [Report a bug](https://github.com/bornaradusin/WallyOS/issues/new/choose).
 
 ## Robot count
 
