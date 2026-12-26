@@ -2,6 +2,77 @@
 
 Every release, newest first. This page updates itself when a release is published; downloads are on the [releases page](https://github.com/bornaradusin/WallyOS/releases).
 
+## [WallyOS 1.3.5](https://github.com/bornaradusin/WallyOS/releases/tag/v1.3.5)
+
+*2026-12-26*
+
+WallyOS 1.3.5: 15 new tricks and games, moods, Habitat mode, and more variety in his idle tricks.
+
+Use wire-pod 1.2.3 or newer: it brings the new voice phrases, the Habitat mode switch and the lighter Home Assistant link. wire-pod 1.2.2 still works, just without that saving.
+
+##### Install
+
+- **Any Vector**: open the [WallyOS setup page](https://bornaradusin.github.io/WallyOS/setup/) in Chrome or Edge on a computer or Android phone. It pairs the robot, unlocks it if needed, installs WallyOS and connects it to wire-pod.
+- **Already on WallyOS**: nothing to do. He updates himself from this page.
+- **From WireOS**: SSH into the robot as root and run:
+
+  ```sh
+  update-os https://github.com/bornaradusin/WallyOS/releases/download/v1.3.5/wallyos-1.3.5.ota
+  ```
+
+  It downloads and installs in a few minutes and restarts by itself.
+
+For the SSH install you need an **unlocked (dev)** Vector that already runs **WireOS**. Either way you need a voice server such as [wire-pod](https://github.com/kercre123/wire-pod) (or [this build of it](https://github.com/bornaradusin/wire-pod)). Your settings, wake word and robot identity are kept. To go back to WireOS, install WireOS's own update the same way.
+
+##### New
+
+- Idle tricks don't repeat as often, and the same one never comes twice in a row while others can run.
+- Snake game at most every few hours, and never at night or in the dark.
+- More cute idles on the charger in the evening while the room is lit; lights off means bedtime.
+- Songs, fist bumps and keepaway at most every 20 minutes to an hour.
+- "Sing a song" picks a different song than the last two.
+- When his battery is low and he can't find his charger, he asks for help and goes to sleep. Picking him up, touching him or putting him on the charger starts the search again.
+- He has moods: ignore him for a long time or handle him roughly and he gets a bit grumpy; pet him, talk to him or play with him and he cheers up.
+- Messages and announcements play as soon as they arrive, day or night.
+- Remembers what he did recently even after a restart, so he doesn't repeat himself.
+- Habitat mode switch in wire-pod: he stays fully playful and just treats white lines as the edge (works on a desk with lines, no walls needed).
+- The setup page sees when a robot already runs the newest WallyOS and skips the install.
+- A "don't auto-update" setting left over from another firmware is cleared once, so WallyOS updates arrive.
+- Sleeps more calmly at night: no stirring.
+- Snores for a few seconds as he falls asleep, then sleeps quietly.
+- A bad eye colour setting falls back to the default colour.
+- Peekaboo: hide your face and show it again, and he says "Peekaboo!".
+- Ticklish: a few quick taps on his back make him giggle and wriggle.
+- "Let's play hide and seek": he covers his eyes, counts, then comes looking for you.
+- "Come here" has new ways to answer: an eager start, a happy hello when he gets to you, and sometimes "Coming!" or "Here I am!".
+- "Cheer for me": pom-pom arms, a cheer and a happy spin.
+- When he gets close to his temperature limit he wilts, fans himself with his arm and rests until he has cooled down.
+- "It's my birthday": confetti, a party spin, and he sings Happy Birthday.
+- "Freeze!": he stops dead with frozen eyes, then wobbles back to life.
+- Say "bless you" after he sneezes and he thanks you.
+- Shout "boo!" while he has the hiccups and the fright cures them.
+- "Give me a kiss": a wink, a smooch, and his eyes turn into hearts.
+- "Be a fire truck": he does his fire truck siren, and sometimes does it by himself.
+- Animal impressions: "be a dog", "be a cat" or "do an animal", and now and then on his own.
+- "Let's work out": he lifts weights with his arm, strong or tired depending on his mood and battery. When he is lively he works out by himself too.
+- "Are you hungry?": he munches a pretend snack, and has one by himself when his battery gets lower.
+- Wild West whistle: he whistles a cowboy tune with a dance and cowboys on his screen; say "how does the wild west sound".
+- "How does formula one sound?": he revs like an F1 car, the screen rushes past behind his eyes, and he flicks on every gear shift.
+- "How bad are you?": red devil eyes with little horns, and he says it twice.
+- Runs cooler: less work while he's idle.
+- Looks for faces once a second when nobody is around, and five times a second when someone is in view.
+- Tells Home Assistant when he is touched, picked up, charging or on his charger only when it changes, so wire-pod no longer keeps a busy connection open to him (needs wire-pod 1.2.3).
+
+##### Fixed
+
+- The glitchy-eyes moment came far too often when he saw a face.
+- The camera view kept running after you left it.
+- Snoring, slurping while eating and three bored-moment animations played no sound.
+- In some of his own animations the left eye wasn't a mirror of the right (grumpy, lonely, focused, droopy and scheming looks, and the swapped versions of his tricks).
+- His own sounds played louder than Vector's.
+- Some of his own animations held his head lower than Vector's do.
+- The volume setting now controls all his sounds evenly.
+
 ## [WallyOS 1.3.4](https://github.com/bornaradusin/WallyOS/releases/tag/v1.3.4)
 
 *2026-12-23*
